@@ -4,7 +4,7 @@ Azure](https://azure.microsoft.com/).
 **Contents**
 
 1. [Learn about Microsoft Azure (optional)](#learn-about-microsoft-azure)
-1. Detailed Instructions
+2. [Setting up an account](#setting-up-an-account)
 
 1.0 Connect to your Azure subscription;
 
@@ -70,35 +70,29 @@ budgets](https://docs.microsoft.com/en-gb/learn/modules/analyze-costs-create-bud
 Setting up budget alerts early is crucial to make sure to stay within budget.
 
 
-# Detailed Instructions:
+# Setting up an account
 
+## Azure for Students
 
-## 1. Connect to your Azure subscription.
+If you are a student you may be eligible to create an account an receive a $100 credit without the need for a credit card!
 
-Link: [https://portal.azure.com](https://portal.azure.com/)
+Head to [Azure for students](https://azure.microsoft.com/en-au/free/students/)
+to find out more.
 
-Note: You can use multiple Azure subscription if you have it. 
+## Free Azure account with a credit card
 
+For non-students, you can sign up for a new Azure subscription with a credit
+cardand receive a $280 credit.
 
- 
-### 1.1 Azure for Students:
+Head to [Azure free](https://azure.microsoft.com/en-au/free/) to find out more.
 
-That&#39;s the default Microsoft plan for students. You will have free credits (your school email address or your school verification code will be required).
+_Note: that your credit card number will be required by following the
+Microsoft agreement through the process (see Microsoft policy and agreement
+through the link below).
 
-[https://azure.microsoft.com/en-au/free/students/](https://azure.microsoft.com/en-au/free/students/)
-
- 
-### 1.2 Azure Free account.:
-
-If you don&#39;t have the student credentials and EY subscription (1.1 and 1.2) you can get a free Azure subscription.
-
-_Note:_ _that your credit card number will be required by following the Microsoft agreement through the process (see Microsoft policy and agreement through the link below).
-
-By using this option, you will receive $200 of credits. Also, once you reach it your subscription will be automatically disabled by Microsoft. **Make sure you don&#39;t activate &quot;pay as you go&quot; option**. If you do it, you will be responsible for your own credit costs/ spending.
-
-[https://azure.microsoft.com/en-us/free/](https://azure.microsoft.com/en-us/free/)
-
-_Note:_ _You will need a Microsoft email account (Hotmail/ outlook). Below are the benefits. You will only be charged if you choose to upgrade it to &quot;Pay as you Go&quot;. Below are the benefits of Free subscription (as mentioned above). Make sure you read the Azure Free account FAQ:_ [https://azure.microsoft.com/en-au/free/free-account-faq/](https://azure.microsoft.com/en-au/free/free-account-faq/)
+You won't be charged unless you choose to upgrade. Before the end of your first
+30 days, you'll be notified and have the chance to upgrade and start paying
+only for the resources you use beyond the free amounts._
 
 ![](images/5.png)
 
