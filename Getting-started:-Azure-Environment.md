@@ -5,16 +5,7 @@ Azure](https://azure.microsoft.com/).
 
 1. [Learn about Microsoft Azure (optional)](#learn-about-microsoft-azure)
 2. [Setting up an account](#setting-up-an-account)
-
-1.0 Connect to your Azure subscription;
-
-1.1 Azure for Students;
-
-1.2 Azure Free account;
-
-2.0 Setting up your SSH key;
-
-2.1 Create your SSH Key;
+3. [Creating an SSH key](#creating-an-ssh-key)
 
 2.2 Run ARM template (Magic link) in Azure Cloud;
 
@@ -101,7 +92,11 @@ only for the resources you use beyond the free amounts._
 
 Before you can launch the _Cube in a Box_ environment, you need an SSH key
 pair. If you're already familiar with SSH key and how to use them, you can
-probably skip this section. 
+probably skip this section.
+
+_Note that connecting with SSH isn't required, but may be useful for advanced
+usage and technical troubleshooting. However an SSH key is required to create
+the environment._
 
 SSH keys are like a special, extra secure password, typically used as the
 standard way to authenticate access to Linux servers, like the one used for the
@@ -114,9 +109,9 @@ cryptographic algorithms make it work. Cool!
 
 There are a few different ways to create SSH keys:
 
-* [Using the Azure portal](./Create-SSH-Keys:-Azure): no need to install anything
-* Using PuTTY and PuTTYGen: common for Windows users
-* Using the command line: Fastest way, uses tools already available on Linux/MacOS.
+* [Using the command line](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent): Fastest method, uses tools already available on Linux, MacOS, and latest Windows versions (courtesy of GitHub)
+* [Using the Azure portal](./Create-SSH-Keys:-Azure): No need to install anything
+* [Using PuTTY and PuTTYGen](https://www.digitalocean.com/docs/droplets/how-to/add-ssh-keys/create-with-putty/): Common for Windows users (courtesy of Digital Ocean)
 
 # 2.2 Run ARM template (Magic link) in Azure Cloud
 
