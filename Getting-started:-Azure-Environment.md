@@ -6,6 +6,7 @@ Azure](https://azure.microsoft.com/).
 1. [Learn about Microsoft Azure (optional)](#learn-about-microsoft-azure)
 2. [Setting up an account](#setting-up-an-account)
 3. [Creating an SSH key](#creating-an-ssh-key)
+4. [Deploy your Cube in a Box](#deploy-your-cube-in-a-box)
 
 2.2 Run ARM template (Magic link) in Azure Cloud;
 
@@ -113,39 +114,39 @@ There are a few different ways to create SSH keys:
 * [Using the Azure portal](./Create-SSH-Keys:-Azure): No need to install anything
 * [Using PuTTY and PuTTYGen](https://www.digitalocean.com/docs/droplets/how-to/add-ssh-keys/create-with-putty/): Common for Windows users (courtesy of Digital Ocean)
 
-# 2.2 Run ARM template (Magic link) in Azure Cloud
+# Deploy the _Cube in a Box_
 
-Now you should be prepared to run your **ARM template (Magic link)** in Azure Cloud. Follow the next steps to deploy it.
+Now you should be prepared to deploy your very own _Cube in a Box_ in Azure
+Cloud. Follow the next steps to deploy it.
 
-Go to the same Git repository (readme file) and click in &quot; **Deploy to Azure**&quot;, as below. That&#39;s the ARM Template link (magic link) which contain the infrastructure that will be deployed for Cube-in-a-box. The link below contains the Source-Code repository.
+Make sure you [have an Azure account](#setting-up-an-account) and are logged in
+to the [Azure Portal](https://portal.azure.com), then go ahead and click the
+link below:
 
-[https://github.com/codeindulgence/cube-in-a-box-dea.git](https://github.com/codeindulgence/cube-in-a-box-dea.git)
+[![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FEY-Data-Science-Program%2F2020-bushfire-challenge%2Fazure%2Fcube-in-a-box-dea-azurerm.json)
 
+This will launch the deployment. You will be prompted for several parameters to
+configure your environment (marked in yellow as shown below).
 
-![](images/14.png)
-
-Click in &quot;Deploy to Azure&quot;. This will launch the deployment. However, you will need to pass the parameters needed as reference to feed the deployment automated (I mark those in &quot;yellow&quot; and described in detail below:
+- **Subscription**: This should be automatically set to your current subscription
+- **Resource Group**: Logical group name for related resources
+- **Region**: The recommended region is _Australia East_, since that is where the
+  data is hosted.
+- **SSH Key**: This is where you enter your **public** SSH key. It should look
+  something like `ssh-rsa xxx.......xxx`
+- **Instance Type**: Choose an instance size. _Note that larger instances will use
+  more credits_
+- **Secret Password**: This is the password you want to use to log in to Jupyter,
+  choose something secure!
+- **SSH Location**: Enter your current internet IP address. You can find it in your
+  computer's network settings, or click [here](https://icanhazip.com/).
 
 ![](images/15.png)
 
-1. **Resource Group:** Choose the resource group that you created in the step 2.4 (&#39;cubeinbox&#39;)
-2. **Region:** It&#39;s going to be the region you choose in the step 2.4 on this manual when you created the Resource Group. (&#39;_Australia East&#39;_)
-3. **SSH Key:** Is the key created in step 1. Paste the whole SSH key in this field that was generate in the step 2.8 of this manual.
+Once you populated everything accordingly, then click the "Review + Create"
+button.
 
-E.g SSH Key dummy: &#39;ssh-rsa vbk….n…..Ygm/uUcpjarM0= generated-by-azure&#39;;
-
-
-1. **Instance Type:** You can choose 16Gb (Small VM) or 56Gb (large VM). _Note:_ _The larger value is going to spend more credits._
-2. **SecretPassword:** Type: \&lt;choose your own secure password\&gt; (that&#39;s going to be your Jupyter password that you are going to use in the latest step to be able to launch Jupyter.
-3. **My IP:** It must be your laptop&#39;s IP. Paste here your local IP address.
-
-_Note:_ _If you don&#39;t know your IP (don&#39;t worry), just type in Google &quot;My IP&quot;, as below, or use this website:_ [https://www.whatismyip.com/](https://www.whatismyip.com/)
-
-![](images/16.png)
-
-1. Once you populated everything accordingly as explained above, then click in &quot; **Review + Create**&quot; button.
-
-The validation screen will come up. Then, click in &quot; **Create**&quot; button (bottom left):
+The validation screen will come up. Then, click in " **Create**" button (bottom left):
 
 ![](images/17.png)
 
@@ -155,15 +156,15 @@ _Note:_ _During this time, the following will be created: Virtual Machine (VM), 
 
 ![](images/18.png)
 
-After approximately 10-15 mins (it will depend on the region you are deploying) the ARM deployment (magic link) should complete, and then you will be able to see the &quot;cube in a box&quot; deployed successfully as per example below.
+After approximately 10-15 mins (it will depend on the region you are deploying) the ARM deployment (magic link) should complete, and then you will be able to see the "cube in a box" deployed successfully as per example below.
 
-Click in &quot; **Go to Resource Group**&quot; and you will be able to see the complete solution (whole infrastructure and the VM) for **cubeinbox** :
+Click in " **Go to Resource Group**" and you will be able to see the complete solution (whole infrastructure and the VM) for **cubeinbox** :
 
 ![](images/19.png)
 
 ![](images/20.png)
 
-_Note:_ _After clicking this button, the Resource Group &quot;cubeinbox&quot; will be launched with all the solution deployed:_
+_Note:_ _After clicking this button, the Resource Group "cubeinbox" will be launched with all the solution deployed:_
 
 ![](images/21.png)
 
@@ -201,19 +202,19 @@ If you have a Development or Production subscription you probably don&#39;t need
 
 ### 4.2 Shutting down the VM to reduce costs
 
-We might also not want to deploy the solution every single time. In that case you can just go to the VM and click in &quot; **stop**&quot; and it will shut down your VM saving you to get charged with the underline spending/ infrastructure costs.
+We might also not want to deploy the solution every single time. In that case you can just go to the VM and click in " **stop**" and it will shut down your VM saving you to get charged with the underline spending/ infrastructure costs.
 
 ![](images/27.png)
 
 ### 4.3 Deleting the solution
 
-To delete the solution, follow the steps below (recommended for who is using his &quot;own&quot; credit card and activate a subscription &quot;pay as you go&quot; or if you have a EY subscription and don&#39;t want to spend your credits overnight:
+To delete the solution, follow the steps below (recommended for who is using his "own" credit card and activate a subscription "pay as you go" or if you have a EY subscription and don&#39;t want to spend your credits overnight:
 
 Deleting your solution (deployment):
 
 Once you finish all your work make sure you delete your solution to avoid consume your Azure Credits ($$) unnecessarily. You can always deploy the solution again.
 
-To delete the solution, go to the Resource Group &quot; **Cubeinbox**&quot; and click in Delete. Then confirm it by paste (or type) the Resource Group name:
+To delete the solution, go to the Resource Group " **Cubeinbox**" and click in Delete. Then confirm it by paste (or type) the Resource Group name:
 
 ![](images/28.png)
 
@@ -228,9 +229,9 @@ To delete the solution, go to the Resource Group &quot; **Cubeinbox**&quot; and 
 
 **For EY only (or other Org. That uses Dynamic IP address):** Because EY network uses dynamic address space for IP allocation (which is good practice) when you restart your EY laptop your IP address might change so your EY laptop might get another IP address. If this happen when you try to reach Jupyter notebook you might get an error and you will need to check if your current IP is the same of the IP address that you used before on in Section 2.2.
 
-For that you will need to choose &quot; **Network**&quot; tab (as below) to change your IP:
+For that you will need to choose " **Network**" tab (as below) to change your IP:
 
-Click in every single Network interface as I am showing below (HTTP, HTTPS, SSH and AzureNotebooks) and compare it with your current IP (google your new IP &quot;My IP&quot; as you did on the section 2.2).
+Click in every single Network interface as I am showing below (HTTP, HTTPS, SSH and AzureNotebooks) and compare it with your current IP (google your new IP "My IP" as you did on the section 2.2).
 
 If it&#39;s different it means that your laptop has a different IP, so in that case you will need to update your IP. 
 
