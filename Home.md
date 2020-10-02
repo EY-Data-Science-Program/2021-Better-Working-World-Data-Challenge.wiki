@@ -2,4 +2,4 @@
 
 * Getting Started: Azure
 
-<b>test</b>
+<a href='https://github.com/EY-Data-Science-Program/2020-bushfire-challenge/wiki/Getting-started:-Azure-Environment'>test</a>
