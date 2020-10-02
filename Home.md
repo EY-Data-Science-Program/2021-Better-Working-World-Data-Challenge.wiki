@@ -1,3 +1,3 @@
 # Welcome to the EY NextWave Data Science Challenge 2020
 
-* [Getting Started: Azure](/EY-Data-Science-Program/2020-bushfire-challenge/wiki)
+* [Getting Started: Azure](/)
