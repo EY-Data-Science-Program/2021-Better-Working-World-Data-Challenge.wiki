@@ -86,7 +86,7 @@ By using this option, you will receive $200 of credits. Also, once you reach it 
 
 _Note:_ _You will need a Microsoft email account (Hotmail/ outlook). Below are the benefits. You will only be charged if you choose to upgrade it to &quot;Pay as you Go&quot;. Below are the benefits of Free subscription (as mentioned above). Make sure you read the Azure Free account FAQ:_ [https://azure.microsoft.com/en-au/free/free-account-faq/](https://azure.microsoft.com/en-au/free/free-account-faq/)
 
-<img src="images\5.png" width=420 height=420 />
+![](images\5.png)
 
 ## 2.0 Setting up your SSH key
 
@@ -100,15 +100,15 @@ You can create the SSH key following the instructions here using different ways:
 
 Type SSH in the Search bar (top) and then choose SSH Key service (Marketplace).
 
-<img src="images\6.png" width=580 height=580 />
+![](images/6.png)
 
 In SSH Key screen, click in &quot; **Create**&quot;.
 
-<img src="images\7.png" width=340 height=340 />
+![](images/7.png)
 
 You will be directed to the following screen.
 
-<img src="images\8.png" width=420 height=420 />
+![](images/8.png)
 
 1. Subscription: The &#39;Subscription&#39; field is going to change depending on the type of subscription you are using. It will appear &quot;Azure for Students&quot; (For Azure for Students subscription), &quot;Visual Studio Professional Subscription&quot; (for EY Azure subscription) or &quot;Free&quot; for Azure Free account.
 2. Resource group:Understand &#39;Resource group&#39; as a container (or folder) that will comprise your cube-in-a-box-solution once you deploy it by following the next steps.
@@ -124,19 +124,19 @@ Because I am in Sydney, I choose &quot;_Australia East_&quot;. E.g.: If you are 
 2. SSH public key source: &quot;Generate new Key Pair&quot; (choose this option).
 3. Click **&quot;Review + Create&quot;** button, as below:
 
-<img src="images\9.png" width=420 height=420 />
+![](images/9.png)
 
 1. The validation screen will appear. Click in &quot; **Create**&quot; button, as below:
 
-<img src="images\10.png" width=380 height=380 />
+![](images/10.png)
 
 1. Click in &quot; **Download Private Key and Create Resource**&quot;, as below:
 
-<img src="images\11.png" width=380 height=380 />
+![](images/11.png)
 
 1. Once the deploy is complete (it should take about 10 seconds), click in &quot; **Go to Resource**&quot;:
 
-<img src="images\12.png" width=380 height=380 />
+![](images/12.png)
 
 1. In &quot; **Public Key**&quot; (right side of the main panel of information, below &quot;Name&quot; record – see screenshot below), hover the mouse over the &quot;Public Key&quot;. A small icon will appear. Click on it and then it will copy the SSH key (format - as sample below), and you should paste it in a _notepad_ or _word_ document temporarily.
 
@@ -146,7 +146,7 @@ _Note:__ **This is your SSH Key.** _ _It&#39;s private/confidential, and you wil
  |
 | --- |
 
-<img src="images\13.png" width=520 height=520 />
+![](images/13.png)
 
 ### 2.2 Run ARM template (Magic link) in Azure Cloud
 
@@ -157,11 +157,11 @@ Go to the same Git repository (readme file) and click in &quot; **Deploy to Azur
 [https://github.com/codeindulgence/cube-in-a-box-dea.git](https://github.com/codeindulgence/cube-in-a-box-dea.git)
 
 
-<img src="images\14.png" width=880 height=880 />
+![](images/14.png)
 
 Click in &quot;Deploy to Azure&quot;. This will launch the deployment. However, you will need to pass the parameters needed as reference to feed the deployment automated (I mark those in &quot;yellow&quot; and described in detail below:
 
-<img src="images\15.png" width=480 height=480 />
+![](images/15.png)
 
 1. **Resource Group:** Choose the resource group that you created in the step 2.4 (&#39;cubeinbox&#39;)
 2. **Region:** It&#39;s going to be the region you choose in the step 2.4 on this manual when you created the Resource Group. (&#39;_Australia East&#39;_)
@@ -176,47 +176,47 @@ E.g SSH Key dummy: &#39;ssh-rsa vbk….n…..Ygm/uUcpjarM0= generated-by-azure&#
 
 _Note:_ _If you don&#39;t know your IP (don&#39;t worry), just type in Google &quot;My IP&quot;, as below, or use this website:_ [https://www.whatismyip.com/](https://www.whatismyip.com/)
 
-<img src="images\16.png" width=480 height=480 />
+![](images/16.png)
 
 1. Once you populated everything accordingly as explained above, then click in &quot; **Review + Create**&quot; button.
 
 The validation screen will come up. Then, click in &quot; **Create**&quot; button (bottom left):
 
-<img src="images\17.png" width=520 height=520 />
+![](images/17.png)
 
 The ARM template deployment will start, as below. Go and grab a tea or coffee. The deployment will take **10-15 mins** to complete.
 
 _Note:_ _During this time, the following will be created: Virtual Machine (VM), internal boot disks, external disks, storage, network interface, public-ip, Network Security Group (NSG) - firewall, virtual network, SSH Key. Before cloud technology exists, this would take days or weeks!_
 
-<img src="images\18.png" width=480 height=480 />
+![](images/18.png)
 
 After approximately 10-15 mins (it will depend on the region you are deploying) the ARM deployment (magic link) should complete, and then you will be able to see the &quot;cube in a box&quot; deployed successfully as per example below.
 
 Click in &quot; **Go to Resource Group**&quot; and you will be able to see the complete solution (whole infrastructure and the VM) for **cubeinbox** :
 
-<img src="images\19.png" width=300 height=300 />
+![](images/19.png)
 
-<img src="images\20.png" width=480 height=480 />
+![](images/20.png)
 
 _Note:_ _After clicking this button, the Resource Group &quot;cubeinbox&quot; will be launched with all the solution deployed:_
 
-<img src="images\21.png" width=780 height=780 />
+![](images/21.png)
 
 ## 3.0 Plotting your first image in Jupyter
 
 Still in the same screen, get the VM public IP by clicking in the VM (Virtual Machine – Type) &#39; **CubeInaBoxCPUXX**&#39;. Copy the Public IP and paste it in your browser (I&#39;m using Chrome):
 
-<img src="images\22.png" width=780 height=780 />
+![](images/22.png)
 
 Deployment is done! Once you paste the **Public IP** address in your **browser** you will be able to launch Jupyter. Type the password (the one you choose on the step 7) and the below screen will come up and you can click in the notebook and run it as below:
 
-<img src="images\23.png" width=780 height=780 />
+![](images/23.png)
 
-<img src="images\24.png" width=780 height=780 />
+![](images/24.png)
 
 You are going to see the notebook and you can run it (shift + enter) over the command line.
 
-<img src="images\25.png" width=740 height=740 />
+![](images/25.png)
 
 **IMPORTANT** : Please see Section 4 on how to **shut down your VM to prevent extra credits from being subtracted** when not in use.
 
@@ -230,7 +230,7 @@ You can use Azure Pricing calculator to estimate the cost of the VM you choose b
 
 If your subscription achieves your limit of credits you will receive the follow message in your email.
 
-<img src="images\26.png" width=540 height=540 />
+![](images/26.png)
 
 If you have a Development or Production subscription you probably don&#39;t need to worry about optimizing your spending, so you may not need to delete the infrastructure resources that you created.
 
@@ -238,7 +238,7 @@ If you have a Development or Production subscription you probably don&#39;t need
 
 We might also not want to deploy the solution every single time. In that case you can just go to the VM and click in &quot; **stop**&quot; and it will shut down your VM saving you to get charged with the underline spending/ infrastructure costs.
 
-<img src="images\27.png" width=540 height=540 />
+![](images/27.png)
 
 ### 4.3 Deleting the solution
 
@@ -250,13 +250,13 @@ Once you finish all your work make sure you delete your solution to avoid consum
 
 To delete the solution, go to the Resource Group &quot; **Cubeinbox**&quot; and click in Delete. Then confirm it by paste (or type) the Resource Group name:
 
-<img src="images\28.png" width=540 height=540 />
+![](images/28.png)
 
-<img src="images\29.png" width=540 height=540 />
+![](images/29.png)
 
-<img src="images\30.png" width=540 height=540 />
+![](images/30.png)
 
-<img src="images\31.png" width=320 height=320 />
+![](images/31.png)
 
 
 ## 5.0 Dynamic IP addresses
@@ -269,12 +269,8 @@ Click in every single Network interface as I am showing below (HTTP, HTTPS, SSH 
 
 If it&#39;s different it means that your laptop has a different IP, so in that case you will need to update your IP. 
 
-<img src="images\32.png" width=840 height=840 />
+![](images/32.png)
 
 Change your IP (1) and save it (2) for every single Network interface (HTTP, HTTPS, SSH and AzureNotebooks) as per the example below. After that you can access your Jupyter notebook through the VM&#39;s public IP as mentioned in Section 3.0:
 
-<img src="images\33.png" width=340 height=340 />
-
-_____
-
-
+![](images/33.png)
