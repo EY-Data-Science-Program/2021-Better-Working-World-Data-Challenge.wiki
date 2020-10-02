@@ -61,8 +61,6 @@ If you are not familiar with Azure Cloud, we suggest the following _Microsoft Le
 
 Link: [https://portal.azure.com](https://portal.azure.com/)
 
-_For EY employees, please go to section 1.1. For students, please go to section 1.2. To sign up for an Azure Free Account, please go to section 1.3._
-
 Note: You can use multiple Azure subscription if you have it. 
 
 
