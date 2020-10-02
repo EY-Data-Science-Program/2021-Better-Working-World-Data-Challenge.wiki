@@ -114,7 +114,7 @@ cryptographic algorithms make it work. Cool!
 
 There are a few different ways to create SSH keys:
 
-* [Using the Azure portal](./Create-SSH-Keys:-Azure.md): no need to install anything
+* [Using the Azure portal](./Create-SSH-Keys:-Azure): no need to install anything
 * Using PuTTY and PuTTYGen: common for Windows users
 * Using the command line: Fastest way, uses tools already available on Linux/MacOS.
 
