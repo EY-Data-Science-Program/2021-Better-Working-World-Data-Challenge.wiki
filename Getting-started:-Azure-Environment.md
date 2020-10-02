@@ -84,7 +84,7 @@ By using this option, you will receive $200 of credits. Also, once you reach it 
 
 _Note:_ _You will need a Microsoft email account (Hotmail/ outlook). Below are the benefits. You will only be charged if you choose to upgrade it to &quot;Pay as you Go&quot;. Below are the benefits of Free subscription (as mentioned above). Make sure you read the Azure Free account FAQ:_ [https://azure.microsoft.com/en-au/free/free-account-faq/](https://azure.microsoft.com/en-au/free/free-account-faq/)
 
-![](images\5.png)
+![](images/5.png)
 
 ## 2.0 Setting up your SSH key
 
