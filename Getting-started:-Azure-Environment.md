@@ -1,23 +1,10 @@
-# Detailed Instructions Guide - &#39;Cube in a box&#39; deployment in Microsoft Azure from Windows laptop
+Follow this guide to set up a _Cube in a Box_ using [Microsoft
+Azure](https://azure.microsoft.com/).
 
+**Contents**
 
-Author: _Jorge Luis Kerches Menezes - Data Engineer_
-
-Date: 04/09/2020
-
-Last updated:_29/09/2020
-
-Purpose:_Step by step instruction
-
-Audience: _Windows (End-user)
-
-
-# Contents
-
-
- Getting Started;
-
- Detailed Instructions;
+1. [Learn about Microsoft Azure (optional)](#learn-about-microsoft-azure)
+1. Detailed Instructions
 
 1.0 Connect to your Azure subscription;
 
@@ -44,14 +31,43 @@ Audience: _Windows (End-user)
 5.0 Dynamic IP addresses.
 
 
-# Getting Started:
+# Learn about Microsoft Azure
 
+If you are new to Microsoft Azure, the following resources are a great place to
+familiarise yourself with the basic concepts.
 
-If you are not familiar with Azure Cloud, we suggest the following _Microsoft Learn_ modules to get you started:
+[Microsoft Learn](https://docs.microsoft.com/en-us/learn/) is a free,
+interactive, hands-on training platform that helps developing technical skills
+related to Microsoft products such as Azure.
 
-[Core Cloud Services - Manage services with the Azure portal](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Flearn%2Fmodules%2Ftour-azure-portal%2F&amp;data=02%7C01%7CAndreas.Wilm%40microsoft.com%7C5c984e9b39cd47776b8108d5f977088%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C637364451332921652&amp;sdata=Y4hYxX7VEMnhhSJnl%2FAT%2FMR1s8EkLdjsR8P0mpvyIks%3D&amp;reserved=0) (1h)
+Training modules are bite-sized and organized by learning path. Different paths
+and modules can be selected by choosing a role, such as [data
+scientist](https://docs.microsoft.com/en-us/learn/browse/?roles=data-scientist&resource_type=learning%20path).
 
-[Introduction to Azure virtual machines](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Flearn%2Fmodules%2Fintro-to-azure-virtual-machines%2F&amp;data=02%7C01%7CAndreas.Wilm%40microsoft.com%7C5c984e9b39cd47776b8108d85f977088%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C637364451332931650&amp;sdata=Xroh0sbihGFLwBRQvFIyIf5VskjZZz4NG%2BxgFJWSQCg%3D&amp;reserved=0) (1h)
+These paths are also a good start to prepare for certifications, such as the
+[Azure Data Scientist
+Associate](https://docs.microsoft.com/en-us/learn/certifications/azure-data-scientist).
+
+Modules take between 30 minutes to two hours to complete. The learning paths
+are a collection of modules. We recommend to skip those that are not of
+interest.
+
+Here is the full [list of learning paths, recommended for aspiring Data
+Scientists](https://docs.microsoft.com/en-us/learn/browse/?roles=data-scientist&resource_type=learning%20path).
+One learning path of special interest is the [Foundations of data
+science](https://docs.microsoft.com/en-us/learn/paths/foundations-data-science/).
+In addition, we recommend to cherry-pick modules from the [Azure Fundamentals
+path](https://docs.microsoft.com/en-us/learn/paths/azure-fundamentals/), such
+as:
+
+* [Introduction to Azure](https://docs.microsoft.com/en-us/learn/modules/welcome-to-azure/)
+* [Create an Azure Account](https://docs.microsoft.com/en-us/learn/modules/create-an-azure-account/)
+* [Core Cloud Services - Manage services with the Azure portal](https://docs.microsoft.com/en-us/learn/modules/tour-azure-portal/) (1h)
+* [Introduction to Azure virtual machines](https://docs.microsoft.com/en-us/learn/modules/intro-to-azure-virtual-machines/) (1h)
+
+And finally we recommend to take the module on [cost optimization and
+budgets](https://docs.microsoft.com/en-gb/learn/modules/analyze-costs-create-budgets-azure-cost-management/).
+Setting up budget alerts early is crucial to make sure to stay within budget.
 
 
 # Detailed Instructions:
