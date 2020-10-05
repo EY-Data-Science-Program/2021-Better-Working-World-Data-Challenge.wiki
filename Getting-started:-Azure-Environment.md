@@ -6,7 +6,7 @@ Azure](https://azure.microsoft.com/).
 1. [Learn about Microsoft Azure (optional)](#learn-about-microsoft-azure)
 2. [Setting up an account](#setting-up-an-account)
 3. [Creating an SSH key](#creating-an-ssh-key)
-4. [Deploy your Cube in a Box](#deploy-your-cube-in-a-box)
+4. [Deploy the Cube in a Box](#deploy-the-cube-in-a-box)
 
 2.2 Run ARM template (Magic link) in Azure Cloud;
 
