@@ -22,7 +22,7 @@ You will be directed to the following screen.
 2. Resource group:Understand &#39;Resource group&#39; as a container (or folder) that will comprise your cube-in-a-box-solution once you deploy it by following the next steps.
 
 - Click in &quot; **Create new&quot; button** in the _Resource group_ tab.
-- Type &#39;_cubeinbo_x&#39; and then click in &quot; **OK**&quot;:
+- Type &#39;cubeinbox&#39; and then click in &quot; **OK**&quot;:
 
 1. Region: That should be a logical decision. If you are in Australia the preferable locations should be &quot;Australia East (Sydney)&quot; or &quot;Australia Southeast (Melbourne)&quot;. This will be the region where your cube-in-box solution will be deployed (datacentre). The closer the region the faster the connection (short distance = less network latency).
 
