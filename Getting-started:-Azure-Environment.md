@@ -13,9 +13,9 @@ Azure](https://azure.microsoft.com/).
 Once you have provisioned your _Cube in a Box_, check out the following
 guides for additional technical support.
 
-- [Cost Management: Azure](./Getting-Started:-Azure.md): Learn how to get the best out of your credits
-- [Dynamic IP Addresses](./Dynamic-IP-Addresses.md): Update your _Cube_ config if your IP changes
-- [Code management and collaboration](./Code-Management-and-Collaboration.md): Tips on how to manage your code and work with others
+- [Cost Management: Azure](./Cost-Management:-Azure): Learn how to get the best out of your credits
+- [Dynamic IP Addresses](./Dynamic-IP-Addresses): Update your _Cube_ config if your IP changes
+- [Code management and collaboration](./Code-Management-and-Collaboration): Tips on how to manage your code and work with others
 
 # Learn about Microsoft Azure
 

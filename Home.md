@@ -1,7 +1,7 @@
 ![EY NextWave Data Science Challenge 2020](images/banner.png)
 
 ## Welcome!
-Short intro
+TBC Short intro
 
 ### Background
 TBC (background on bushfires)
@@ -33,4 +33,5 @@ handling bushfires.
 - Read about bushfire analysis (link TBC)
 - Read about the Open Data Cube (link TBC)
 - [Deploy to Azure](./Getting-started:-Azure-Environment)
-- [Deplot to AWS](./Getting-started:-AWS-Environment)
+- [Deploy to AWS](./Getting-started:-AWS-Environment)
+- [Code management and collaboration](./Code-Management-and-Collaboration)
