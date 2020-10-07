@@ -102,10 +102,10 @@ given to the server then you use the private key to log in. This way your
 secret login information is never actually sent over any network, special
 cryptographic algorithms make it work. Cool!
 
-There are a few different ways to create SSH keys:
+There are a number of methods for creating SSH keys:
 
 * [Using the command line](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent): Fastest method, uses tools already available on Linux, MacOS, and latest Windows versions (courtesy of GitHub)
-* [Using the Azure portal](./Create-SSH-Keys:-Azure): No need to install anything
+* [Using the Azure portal](https://docs.microsoft.com/en-us/azure/virtual-machines/ssh-keys-portal): No need to install anything (courtesy of Azure)
 * [Using PuTTY and PuTTYGen](https://www.digitalocean.com/docs/droplets/how-to/add-ssh-keys/create-with-putty/): Common for Windows users (courtesy of Digital Ocean)
 
 # Deploy the _Cube in a Box_
