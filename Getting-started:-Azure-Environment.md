@@ -8,20 +8,14 @@ Azure](https://azure.microsoft.com/).
 3. [Creating an SSH key](#creating-an-ssh-key)
 4. [Deploy the Cube in a Box](#deploy-the-cube-in-a-box)
 
-2.2 Run ARM template (Magic link) in Azure Cloud;
+**Next Steps**
 
-3.0 Plotting your first image in Jupyter;
+Once you have provisioned your _Cube in a Box_, check out the following
+guides for additional technical support.
 
-4.0 Costs on Azure Subscription;
-
-4.1 Costs and credits;
-
-4.2 Shutting down the VM to reduce costs;
-
-4.3 Deleting the solution;
-
-5.0 Dynamic IP addresses.
-
+- [Cost Management: Azure](./Getting-Started:-Azure.md): Learn how to get the best out of your credits
+- [Dynamic IP Addresses](./Dynamic-IP-Addresses.md): Update your _Cube_ config if your IP changes
+- [Code management and collaboration](./Code-Management-and-Collaboration.md): Tips on how to manage your code and work with others
 
 # Learn about Microsoft Azure
 
@@ -167,76 +161,3 @@ Click in " **Go to Resource Group**" and you will be able to see the complete so
 _Note:_ _After clicking this button, the Resource Group "cubeinbox" will be launched with all the solution deployed:_
 
 ![](images/21.png)
-
-## 3.0 Plotting your first image in Jupyter
-
-Still in the same screen, get the VM public IP by clicking in the VM (Virtual Machine – Type) &#39; **CubeInaBoxCPUXX**&#39;. Copy the Public IP and paste it in your browser (I&#39;m using Chrome):
-
-![](images/22.png)
-
-Deployment is done! Once you paste the **Public IP** address in your **browser** you will be able to launch Jupyter. Type the password (the one you choose on the step 7) and the below screen will come up and you can click in the notebook and run it as below:
-
-![](images/23.png)
-
-![](images/24.png)
-
-You are going to see the notebook and you can run it (shift + enter) over the command line.
-
-![](images/25.png)
-
-**IMPORTANT** : Please see Section 4 on how to **shut down your VM to prevent extra credits from being subtracted** when not in use.
-
-## 4.0 Costs on Azure Subscription:
-
-### 4.1 Costs and credits
-
-Analysis: The amount of credits that is going to be charged will depend on the number of files you will download to the storage and compute (processing/ usage).
-
-You can use Azure Pricing calculator to estimate the cost of the VM you choose based on your usage. It&#39;s going to depend of every single person. [https://azure.microsoft.com/en-au/pricing/calculator/](https://azure.microsoft.com/en-au/pricing/calculator/). You should manage your credits on how to use it wisely.
-
-If your subscription achieves your limit of credits you will receive the follow message in your email.
-
-![](images/26.png)
-
-If you have a Development or Production subscription you probably don&#39;t need to worry about optimizing your spending, so you may not need to delete the infrastructure resources that you created.
-
-### 4.2 Shutting down the VM to reduce costs
-
-We might also not want to deploy the solution every single time. In that case you can just go to the VM and click in " **stop**" and it will shut down your VM saving you to get charged with the underline spending/ infrastructure costs.
-
-![](images/27.png)
-
-### 4.3 Deleting the solution
-
-To delete the solution, follow the steps below (recommended for who is using his "own" credit card and activate a subscription "pay as you go" or if you have a EY subscription and don&#39;t want to spend your credits overnight:
-
-Deleting your solution (deployment):
-
-Once you finish all your work make sure you delete your solution to avoid consume your Azure Credits ($$) unnecessarily. You can always deploy the solution again.
-
-To delete the solution, go to the Resource Group " **Cubeinbox**" and click in Delete. Then confirm it by paste (or type) the Resource Group name:
-
-![](images/28.png)
-
-![](images/29.png)
-
-![](images/30.png)
-
-![](images/31.png)
-
-
-## 5.0 Dynamic IP addresses
-
-**For EY only (or other Org. That uses Dynamic IP address):** Because EY network uses dynamic address space for IP allocation (which is good practice) when you restart your EY laptop your IP address might change so your EY laptop might get another IP address. If this happen when you try to reach Jupyter notebook you might get an error and you will need to check if your current IP is the same of the IP address that you used before on in Section 2.2.
-
-For that you will need to choose " **Network**" tab (as below) to change your IP:
-
-Click in every single Network interface as I am showing below (HTTP, HTTPS, SSH and AzureNotebooks) and compare it with your current IP (google your new IP "My IP" as you did on the section 2.2).
-
-If it&#39;s different it means that your laptop has a different IP, so in that case you will need to update your IP. 
-
-![](images/32.png)
-
-Change your IP (1) and save it (2) for every single Network interface (HTTP, HTTPS, SSH and AzureNotebooks) as per the example below. After that you can access your Jupyter notebook through the VM&#39;s public IP as mentioned in Section 3.0:
-
-![](images/33.png)
