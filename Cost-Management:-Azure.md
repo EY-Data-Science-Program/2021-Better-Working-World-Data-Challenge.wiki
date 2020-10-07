@@ -12,6 +12,7 @@ When provisioning your _Cube_ your are given a choice of what size VM to use:
 |----------|--------------------|-------|-----|-----|------------|-------|--------|----------|
 | CPU-16GB | Standard_D4s_v3    | 4     | 16  | No  | 0.32952    | 7.91  | 240.55 | 2.63616  |
 | GPU-56GB | Standard_NC6_Promo | 6     | 56  | Yes | 0.937759   | 22.51 | 684.56 | 7.502072 |
+
 _Prices are in AUD. Listing is subject to change. For more information on
 prices visit the [Azure Calculator](https://azure.microsoft.com/en-au/pricing/calculator/)._
 
