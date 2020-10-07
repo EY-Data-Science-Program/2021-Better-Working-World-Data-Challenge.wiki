@@ -6,6 +6,9 @@ There are two main factors impacting cost:
 1. The size of the VM, i.e. number of CPUs/cores and amount of RAM
 2. How long the VM is turned on for
 
+Note that there is no requirement to use Azure, it is possible to [use the
+Open Data Cube tools on your local machine](./Getting-started:-Local-Environment).
+
 When provisioning your _Cube_ your are given a choice of what size VM to use:
 
 | Option   | VM Type            | vCPUs | RAM | GPU | $/hr       | $/day | $/mon  | $/8h     |
