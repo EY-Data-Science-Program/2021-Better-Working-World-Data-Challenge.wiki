@@ -36,4 +36,5 @@ handling bushfires.
 - [Deploy to AWS](./Getting-started:-AWS-Environment)
 - [Code management and collaboration](./Code-Management-and-Collaboration)
 - [Code management and collaboration](./Download and upload the ZIP file into the Linux VM (CubeInaBox))
-- [Code management and collaboration](./Download the CSV (result file) from Linux VM to your laptop and submit to DC Platform)
+- [Code management and collaboration](./Download-the-CSV-(result-file)-from-Linux-VM-to-your-laptop-and-submit-to-DC-Platform)
+)
