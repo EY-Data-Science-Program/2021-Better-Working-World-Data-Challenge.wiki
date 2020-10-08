@@ -36,11 +36,7 @@ Download the CSV (result file) from Linux VM to your laptop and submit to DC Pla
 
 ![](https://storagemavmwkpieqzt4.blob.core.windows.net/images/42.png)
 
-7.  Make sure you uncompressed your zip file (myPrivateChallenge.zip) and move just the notebook &quot; **Getting started.ipnb**&quot; to your Linux VM (drag and drop it) as below:
-
-![](https://storagemavmwkpieqzt4.blob.core.windows.net/images/43.png)
-
- 8. Download results (CSV file) from the VM to your laptop
+7. Download results (CSV file) from the VM to your laptop
 
 - Your result will be stored in **&#39;/opt/odc/notebooks&#39;** automatically once you finish your work on the &quot; **Getting started.ipnb&quot;** notebook. Just &quot;drag and drop&quot; it from the right side (your Linux VM) to the left side (your own laptop&#39;s desired directory) and submit it to the Data Science platform: [http://datascience.cognistreamer.com/](http://datascience.cognistreamer.com/)
 
