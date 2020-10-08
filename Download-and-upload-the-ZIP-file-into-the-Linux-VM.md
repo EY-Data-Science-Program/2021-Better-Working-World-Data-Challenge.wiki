@@ -1,5 +1,5 @@
 
-Download and upload the ZIP file into the Linux VM (CubeInaBox):
+Download and upload the ZIP file into the Linux VM:
 
 1.  Download **Winscp** tool for windows [https://winscp.net/eng/download.php](https://winscp.net/eng/download.php)
 
