@@ -1,4 +1,4 @@
-
+![](https://storagemavmwkpieqzt4.blob.core.windows.net/images/35.png)
 Download the zip and CSV files and upload the zip file into the VM
 
 1.  Download **Winscp** tool for windows [https://winscp.net/eng/download.php](https://winscp.net/eng/download.php)
