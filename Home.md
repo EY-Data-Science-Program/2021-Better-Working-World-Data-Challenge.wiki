@@ -35,3 +35,4 @@ handling bushfires.
 - [Deploy to Azure](./Getting-started:-Azure-Environment)
 - [Deploy to AWS](./Getting-started:-AWS-Environment)
 - [Code management and collaboration](./Code-Management-and-Collaboration)
+- [Code management and collaboration](./Code-Management-and-Collaboration)
