@@ -123,7 +123,7 @@ This will launch the deployment. You will be prompted for several parameters to
 configure your environment (marked in yellow as shown below).
 
 - **Subscription**: This should be automatically set to your current subscription
-- **Resource Group**: Logical group name for related resources
+- **Resource Group**: Logical group name for related resources. Please "create new" so that you can monitor your Azure credit consumption for this specific resource group. We will also be requesting updates on consumption throughout the Private Challenge, so that we can estimate the effort required to solve the challenge
 - **Region**: The recommended region is _Australia East_, since that is where the
   data is hosted.
 - **SSH Key**: This is where you enter your **public** SSH key. It should look
