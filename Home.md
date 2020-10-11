@@ -37,5 +37,6 @@ handling bushfires.
 - [Code management and collaboration](./Code-Management-and-Collaboration)
 - [Download and upload the ZIP file into the Linux VM](./Download-and-upload-the-ZIP-file-into-the-Linux-VM-using-Winscp-tool
 )
-- [Download the CSV (result file) from Linux VM to your laptop and submit to DC Platform](./Download-the-CSV-(result-file)-from-Linux-VM-to-your-laptop-and-submit-to-DC-Platform)
+- [Download the CSV (result file) from Linux VM to your laptop and submit to DC Platform](./Download-the-CSV-(result-file)-from-Linux-VM-to-your-laptop-and-submit-to-DC-Platform-using-Winscp-tool
+)
 )
