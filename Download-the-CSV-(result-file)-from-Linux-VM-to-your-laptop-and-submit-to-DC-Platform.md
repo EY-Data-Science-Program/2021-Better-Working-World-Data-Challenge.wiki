@@ -1,4 +1,4 @@
-Download the CSV (result file) from Linux VM to your laptop and submit to DC Platform
+Download the CSV (result file) from Linux VM to your laptop and submit to DC Platform using WinSCP tool
 
 1.  Download **Winscp** tool for windows [https://winscp.net/eng/download.php](https://winscp.net/eng/download.php)
 
