@@ -1,4 +1,4 @@
-Implementing VM scheduled auto-shutdown:
+Implementing VM scheduled auto-shutdown
 
 1. In your &#39;Cube InABox&#39; VM click in &#39;Auto-shutdown&#39;:
 
