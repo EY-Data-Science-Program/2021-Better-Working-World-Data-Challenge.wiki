@@ -16,6 +16,7 @@ guides for additional technical support.
 - [Cost Management: Azure](./Cost-Management:-Azure): Learn how to get the best out of your credits
 - [Dynamic IP Addresses](./Dynamic-IP-Addresses): Update your _Cube_ config if your IP changes
 - [Code management and collaboration](./Code-Management-and-Collaboration): Tips on how to manage your code and work with others
+- [Schedule VM Auto-shutdown](./Implementing-VM-scheduled-auto-shutdown): How to save credits by setting up the VM Auto-shutdown
 
 # Learn about Microsoft Azure
 
