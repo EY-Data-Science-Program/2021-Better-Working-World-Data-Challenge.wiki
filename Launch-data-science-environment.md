@@ -1,6 +1,6 @@
 Launch data science environment:
 
-Once you paste the **Public IP** address in your **browser** you will be able to launch the data science environment through Jupyter. Type the password (the one you choose on the step 7) and the below screen will come up. You will see the notebook and run it as below:
+Once you paste the **Public IP** address in your **browser** you will be able to launch the data science environment through Jupyter. Type the password (the one you choose earlier) and the below screen will come up. You will see the notebook and run it as below:
 
 ![](https://storagemavmwkpieqzt4.blob.core.windows.net/images/48.png)
 
