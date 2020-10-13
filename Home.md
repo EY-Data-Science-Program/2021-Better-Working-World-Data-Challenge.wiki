@@ -36,4 +36,3 @@ handling bushfires.
 - [Deploy to AWS](./Getting-started:-AWS-Environment)
 - [Code management and collaboration](./Code-Management-and-Collaboration)
 
-)
