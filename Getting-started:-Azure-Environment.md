@@ -13,10 +13,14 @@ Azure](https://azure.microsoft.com/).
 Once you have provisioned your _Cube in a Box_, check out the following
 guides for additional technical support.
 
+- [Schedule VM Auto-shutdown](./Implementing-VM-scheduled-auto-shutdown): How to save credits by setting up the VM Auto-shutdown
 - [Cost Management: Azure](./Cost-Management:-Azure): Learn how to get the best out of your credits
 - [Dynamic IP Addresses](./Dynamic-IP-Addresses): Update your _Cube_ config if your IP changes
 - [Code management and collaboration](./Code-Management-and-Collaboration): Tips on how to manage your code and work with others
-- [Schedule VM Auto-shutdown](./Implementing-VM-scheduled-auto-shutdown): How to save credits by setting up the VM Auto-shutdown
+- [Download and upload the ZIP file into the Linux VM](./Download-and-upload-the-ZIP-file-into-the-Linux-VM-using-Winscp-tool
+)
+- [Download the CSV (result file) from Linux VM to your laptop and submit to DC Platform](./Download-the-CSV-(result-file)-from-Linux-VM-to-your-laptop-and-submit-to-DC-Platform-using-Winscp-tool
+)
 
 # Learn about Microsoft Azure
 
