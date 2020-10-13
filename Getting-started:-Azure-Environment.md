@@ -110,8 +110,8 @@ cryptographic algorithms make it work. Cool!
 
 There are a number of methods for creating SSH keys:
 
-* [Using the command line](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent): Fastest method, uses tools already available on Linux, MacOS, and latest Windows versions (courtesy of GitHub)
 * [Using the Azure portal](https://docs.microsoft.com/en-us/azure/virtual-machines/ssh-keys-portal): No need to install anything (courtesy of Azure)
+* [Using the command line](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent): Fastest method, uses tools already available on Linux, MacOS, and latest Windows versions (courtesy of GitHub)
 * [Using PuTTY and PuTTYGen](https://www.digitalocean.com/docs/droplets/how-to/add-ssh-keys/create-with-putty/): Common for Windows users (courtesy of Digital Ocean)
 
 # Deploy the data science environment
