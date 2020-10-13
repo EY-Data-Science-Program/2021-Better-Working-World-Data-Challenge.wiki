@@ -1,5 +1,4 @@
-
-Download and upload the ZIP file into the Linux VM:
+Upload Infrared Linescan into the data science environment
 
 1.  Download **Winscp** tool for windows [https://winscp.net/eng/download.php](https://winscp.net/eng/download.php)
 
