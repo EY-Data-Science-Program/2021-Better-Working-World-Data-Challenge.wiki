@@ -7,7 +7,7 @@ Azure](https://azure.microsoft.com/).
 2. [Setting up an account](#setting-up-an-account)
 3. [Creating an SSH key](#creating-an-ssh-key)
 4. [Deploy data science environment](#deploy-data-science-environment)
-5. [Launch data science environment](#deploy-the-cube-in-a-box) Launch-data-science-environment
+5. [Launch data science environment](#Launch-data-science-environment)
 
 **Next Steps**
 
