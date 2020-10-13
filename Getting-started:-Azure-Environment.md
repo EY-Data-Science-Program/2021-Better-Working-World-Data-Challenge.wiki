@@ -1,4 +1,4 @@
-Follow this guide to set up a _Cube in a Box_ using [Microsoft
+Follow this guide to set up a data science environment using [Microsoft
 Azure](https://azure.microsoft.com/).
 
 **Contents**
@@ -11,7 +11,7 @@ Azure](https://azure.microsoft.com/).
 
 **Next Steps**
 
-Once you have provisioned your _Cube in a Box_, check out the following
+Once you have provisioned your data science environment, check out the following
 guides for additional technical support.
 
 - [Schedule VM Auto-shutdown](./Implementing-VM-scheduled-auto-shutdown): How to save credits by setting up the VM Auto-shutdown
@@ -91,7 +91,7 @@ only for the resources you use beyond the free amounts._
 
 # Creating an SSH key
 
-Before you can launch the _Cube in a Box_ environment, you need an SSH key
+Before you can launch the data science environment, you need an SSH key
 pair. If you're already familiar with SSH key and how to use them, you can
 probably skip this section.
 
@@ -101,7 +101,7 @@ the environment._
 
 SSH keys are like a special, extra secure password, typically used as the
 standard way to authenticate access to Linux servers, like the one used for the
-_Cube in a Box_.
+data science environment.
 
 An SSH key has two parts; a public key and a private key. The public key is
 given to the server then you use the private key to log in. This way your
@@ -114,9 +114,9 @@ There are a number of methods for creating SSH keys:
 * [Using the Azure portal](https://docs.microsoft.com/en-us/azure/virtual-machines/ssh-keys-portal): No need to install anything (courtesy of Azure)
 * [Using PuTTY and PuTTYGen](https://www.digitalocean.com/docs/droplets/how-to/add-ssh-keys/create-with-putty/): Common for Windows users (courtesy of Digital Ocean)
 
-# Deploy the _Cube in a Box_
+# Deploy the data science environment
 
-Now you should be prepared to deploy your very own _Cube in a Box_ in Azure
+Now you should be prepared to deploy your very own data science environment in Azure
 Cloud. Follow the next steps to deploy it.
 
 Make sure you [have an Azure account](#setting-up-an-account) and are logged in
@@ -156,7 +156,7 @@ _Note:_ _During this time, the following will be created: Virtual Machine (VM), 
 
 ![](images/18.png)
 
-After approximately 10-15 mins (it will depend on the region you are deploying) the ARM deployment (magic link) should complete, and then you will be able to see the "cube in a box" deployed successfully as per example below.
+After approximately 10-15 mins (it will depend on the region you are deploying) the ARM deployment (magic link) should complete, and then you will be able to see the data science environment deployed successfully as per example below.
 
 Click in " **Go to Resource Group**" and you will be able to see the complete solution (whole infrastructure and the VM) for **cubeinbox** :
 
