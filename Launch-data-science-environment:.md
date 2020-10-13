@@ -8,4 +8,4 @@ Once you paste the **Public IP** address in your **browser** you will be able to
 
 - You are going to see the notebook and you can run it (shift + enter) over the command line.
 
-![](https://storagemavmwkpieqzt4.blob.core.windows.net/images/50.png)
+![](https://storagemavmwkpieqzt4.blob.core.windows.net/images/50.1.png)
