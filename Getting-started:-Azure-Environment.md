@@ -6,8 +6,8 @@ Azure](https://azure.microsoft.com/).
 1. [Learn about Microsoft Azure (optional)](#learn-about-microsoft-azure)
 2. [Setting up an account](#setting-up-an-account)
 3. [Creating an SSH key](#creating-an-ssh-key)
-4. [Deploy data science environment](# Deploy the data science environment)
-5. [Launch data science environment](# Launch-data-science-environment)
+4. [Deploy data science environment](#Deploy-the-data-science-environment)
+5. [Launch data science environment](#Launch-data-science-environment)
 
 **Next Steps**
 
