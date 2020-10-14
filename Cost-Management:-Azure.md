@@ -23,7 +23,7 @@ If you only have $100 of credit, you'll want to use your VM time responsibly, wh
 
 ---
 
-:warning: **Turn off the VM to save credits when not in use!** :warning:
+:warning: **Shut down the VM to save credits when not in use!** :warning:
 
 ---
 
@@ -31,7 +31,11 @@ If you exhaust your credits you will receive the following message via email.
 
 ![](images/26.png)
 
+
+
 ## Shut Down Your VM
+
+You should shut down your VM when you're not using it to save credits. You will still pay a small amount for the disk space, however the bulk of the cost associated with running the VM will be saved.
 
 To shut down your VM:
 
@@ -41,28 +45,13 @@ To shut down your VM:
 
 ![](images/27.png)
 
+
+## Auto shutdown
+
+We strongly recommend you [implement auto shutdown](./Implementing-VM-scheduled-auto-shutdown) as soon as you have finished your deployment. This allows you to set a time that the VM will switch off each day in case you forget to do so after you've finished work. Just remember to disable it temporarily if you're running a big piece of analysis overnight.
+
+
 ## Delete Your Deployment
 
 Once the challenge is over and you have submitted your entry, you may want to
-delete your deployment. Especially if you are using a credit card and have
-opted for pay-as-you-go.
-
-To delete the solution, follow the steps below:
-
-1. Log in to your [Azure Portal](https://portal.azure.com)
-
-2. Navigate to the **Cubinabox** resource group.
-
-  ![](images/28.png)
-  
-3. Click **Delete resource group**
-
-  ![](images/29.png)
-  
-4. Observe the warning! This action is irreversible! Type the resource group name to confirm.
-
-  ![](images/30.png)
-  
-5. That's it!
-
-  ![](images/31.png)
+[delete your deployment](/Deleting-your-data-science-environment). Especially if you are using a credit card and have opted for pay-as-you-go (you will still be charged for the disk space even if the VM is switched off).
