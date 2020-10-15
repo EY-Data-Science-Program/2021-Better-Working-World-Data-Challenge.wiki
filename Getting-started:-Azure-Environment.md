@@ -139,7 +139,7 @@ configure your environment (marked in yellow as shown below).
 - **Secret Password**: This is the password you want to use to log in to Jupyter,
   choose something secure!
 - **SSH Location**: Enter your current internet IP address. You can find it in your
-  computer's network settings, or click [here](https://icanhazip.com/).
+  computer's network settings, or click [here](https://www.showmyip.com/).
 
 ![](images/15.png)
 
