@@ -16,7 +16,7 @@ guides for additional technical support.
 
 - [Schedule VM Auto-shutdown](./Implementing-VM-scheduled-auto-shutdown): How to save credits by setting up the VM Auto-shutdown
 - [How to stop your data science environment](./How-to-stop-your-data-science-environment): How to stop your environment and save credits.
-- [How to delete your data science environment](./Deleting-your-data-science-environment): How to remove your environment. You can aways re-deploy it to get the latest release.
+- [How to delete your data science environment](./Deleting-your-data-science-environment): How to remove your environment. You can always re-deploy it to get the latest release.
 - [Cost Management: Azure](./Cost-Management:-Azure): Learn how to get the best out of your credits
 - [Dynamic IP Addresses](./Dynamic-IP-Addresses): Update your _Cube_ config if your IP changes
 - [Code management and collaboration](./Code-Management-and-Collaboration): Tips on how to manage your code and work with others
@@ -75,7 +75,7 @@ to find out more.
 ## Free Azure account with a credit card
 
 For non-students, you can sign up for a new Azure subscription with a credit
-cardand receive a $280 credit.
+card and receive a $280 credit.
 
 Head to [Azure free](https://azure.microsoft.com/en-au/free/) to find out more.
 
@@ -87,7 +87,7 @@ _You won't be charged unless you choose to upgrade. Before the end of your first
 30 days, you'll be notified and have the chance to upgrade and start paying
 only for the resources you use beyond the free amounts._
 
-![](images/5.png)
+https://storagemavmwkpieqzt4.blob.core.windows.net/images/15.png
 
 # Creating an SSH key
 
