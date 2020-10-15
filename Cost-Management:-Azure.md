@@ -54,4 +54,4 @@ We strongly recommend you [implement auto shutdown](./Implementing-VM-scheduled-
 ## Delete Your Deployment
 
 Once the challenge is over and you have submitted your entry, you may want to
-[delete your deployment](/Deleting-your-data-science-environment). Especially if you are using a credit card and have opted for pay-as-you-go (you will still be charged for the disk space even if the VM is switched off).
+[delete your deployment](./Deleting-your-data-science-environment). Especially if you are using a credit card and have opted for pay-as-you-go (you will still be charged for the disk space even if the VM is switched off).
