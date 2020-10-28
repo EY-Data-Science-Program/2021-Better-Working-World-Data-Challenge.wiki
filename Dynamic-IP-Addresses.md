@@ -30,6 +30,4 @@ Find out your new IP address in your computer's network settings, or click
 
 5. Reload your Jupyter. It may take a minute or so to work.
 
-## AWS
 
-TBC
