@@ -1,6 +1,8 @@
 Depending on your network or ISP, the public IP address of your device may
 change periodically, or when you reconnect to the internet (e.g. after
-restarting), this can cause an issue with connecting to your _Cube in a Box_.
+restarting), or when you are connected through 'EY Remote Connect', his can cause an issue with connecting to your _Cube in a Box_.
+
+Make sure you are not connected to the 'EY Remote Connect'.  If still you can't connect to Jupyter follow the steps below:
 
 During setup you were prompted for your current IP address. This is used to
 specify from which IP addresses the server can be connected; limiting who can
@@ -19,7 +21,7 @@ Find out your new IP address in your computer's network settings, or click
 2. Select **Networking** in the left hand navigation.
 
 3. On the **Inbound port rules** tab you will see a list of rules, click into the
-  rules for ports 80, 443 (http, https) and 22 (SSH).
+  rules for ports 80, 443 (http, https), 22 (SSH) and AzureNotebooks.
 
 ![](images/32.png)
 
