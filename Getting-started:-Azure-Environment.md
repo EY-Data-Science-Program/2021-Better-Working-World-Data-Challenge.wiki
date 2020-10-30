@@ -137,7 +137,7 @@ configure your environment (marked in yellow as shown below).
 - **Instance Type**: Choose an instance size. _Note that larger instances will use
   more credits_
 - **Secret Password**: This is the password you want to use to log in to Jupyter,
-  choose something secure!
+  choose something secure and don't forget this password because you will use it when you first login to Jupyter on the item four 'Launch your data science environment'
 - **SSH Location**: Enter your current internet IP address. You can find it in your
   computer's network settings, or click [here](https://www.showmyip.com/).
 
