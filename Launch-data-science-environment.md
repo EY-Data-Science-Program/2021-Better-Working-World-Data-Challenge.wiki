@@ -1,5 +1,16 @@
 Launch data science environment:
 
+Step 1: Start the Virtual Machine (VM).
+
+https://user-images.githubusercontent.com/43000293/97660446-b3104700-1ac5-11eb-9d32-4c1341c94aab.PNG
+
+
+Step 2: Find the Public IP address of the VM. Note this changes each time you restart the VM.
+
+https://user-images.githubusercontent.com/43000293/97660545-04203b00-1ac6-11eb-95f9-17dfe2b845d4.PNG
+
+Step 3: Paste the Public IP address in your browser.
+
 Once you paste the **Public IP** address in your **browser** you will be able to launch the data science environment through Jupyter. Type the password (the one you choose earlier) and the below screen will come up. You will see the notebook and run it as below:
 
 ![](https://storagemavmwkpieqzt4.blob.core.windows.net/images/48.png)
