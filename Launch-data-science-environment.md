@@ -7,7 +7,7 @@ Step 2: Start the VM.
 ![](https://user-images.githubusercontent.com/43000293/97660446-b3104700-1ac5-11eb-9d32-4c1341c94aab.PNG)
 
 
-Step 3: Find the Public IP address of the VM. Note this changes each time you restart the VM.
+Step 3: Once the VM has finished booting up (this takes a few minutes), find the Public IP address of the VM. Note this changes each time you restart the VM.
 
 ![](https://user-images.githubusercontent.com/43000293/97660545-04203b00-1ac6-11eb-95f9-17dfe2b845d4.PNG)
 
