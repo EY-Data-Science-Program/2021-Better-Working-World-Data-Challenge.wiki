@@ -12,7 +12,9 @@ If you have `make`:
 * Index a default region with `make index`
 * View the Jupyter notebook at [http://localhost](http://localhost) using the password `secretpassword`
 
-If you don't have make, you can inspect the [Makefile](Makefile) for the commands that are needed to be executed. You will need to update ports to `"8888:8888"` in your local docker-compose.yml file before running `docker-compose-up`.
+If you don't have make, you can inspect the [Makefile](Makefile) for the commands that are needed to be executed. You will need to update your local docker-compose.yml file before running `docker-compose-up`:
+- change `ports` from `"80:8888"` to `"8888:8888"`
+- add `JUPYTER_ALLOW_INSECURE_WRITES=true` under `jupyter`: `environment`
 
 ## Deploying to AWS
 
