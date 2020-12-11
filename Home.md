@@ -31,7 +31,7 @@ Check ou the links below to get on your way to creating a solution to
 handling bushfires.
 
 - Read about bushfire analysis (link TBC)
-- Read about the Open Data Cube (link TBC)
+- [Read about the Open Data Cube] (https://medium.com/opendatacube/what-is-open-data-cube-805af60820d7)
 - [Deploy to Azure](./Getting-started:-Azure-Environment)
 - [Deploy to AWS](./Getting-started:-AWS-Environment)
 - [Code management and collaboration](./Code-Management-and-Collaboration)
