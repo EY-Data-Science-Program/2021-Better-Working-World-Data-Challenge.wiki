@@ -125,8 +125,8 @@ configure your environment (marked in yellow as shown below).
   more credits_
 - **Secret Password**: This is the password you want to use to log in to Jupyter,
   choose something secure and don't forget this password because you will use it when you first login to Jupyter on the item #5 of this guide - Launch data science environment'
-- **SSH Location**: Enter your current internet IP address. You can find it in your
-  computer's network settings, or click [here](https://www.showmyip.com/).
+- **SSH Location/My IP**: Enter your current internet IP address. You can find it in your
+  computer's network settings or services like [Showmyip](https://www.showmyip.com/). With this, access to your VM is limited to your current IP address! See [this post](./Dynamic-IP-Addresses) on what to do should you've been locked out, when your IP has changed.
 
 ![](images/15.png)
 
