@@ -9,6 +9,7 @@ Azure](https://azure.microsoft.com/).
 1. [Deploy data science environment](#Deploy-the-data-science-environment)
 1. [Launch data science environment](./Launch-data-science-environment)
 1. [Next steps](#Next-Steps)
+1. [FAQ](./FAQ)
 
 # Learn about Microsoft Azure
 
