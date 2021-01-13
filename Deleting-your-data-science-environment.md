@@ -1,6 +1,8 @@
-Deleting your data science environment:
+This guide shows you how to delete the entire data science environment. To achieve this, we'll delete the resource group. Think of resource groups as a virtual asset tag. When deleting it, all resources in this group will be deleted as well. **Note, that this step is irreversible.**
 
-To delete your data science environemnt, go to the Resource Group &quot; **Cubeinbox**&quot; and click in Delete. Then confirm it by paste (or type) the Resource Group name:
+# Steps
+
+To delete your data science environemnt, go to the Resource Group &quot; **Cubeinbox**&quot; (unless you used a different name) and click in Delete. Then reconfirm this action by typing in the Resource Group name:
 
 ![](https://storagemavmwkpieqzt4.blob.core.windows.net/images/53.png)
 
