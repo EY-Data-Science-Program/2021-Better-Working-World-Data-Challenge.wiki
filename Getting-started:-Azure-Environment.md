@@ -3,30 +3,17 @@ Azure](https://azure.microsoft.com/).
 
 **Contents**
 
-1. [Learn about Microsoft Azure (optional)](#learn-about-microsoft-azure)
-2. [Setting up an account](#setting-up-an-account)
-3. [Creating an SSH key](#creating-an-ssh-key)
-4. [Deploy data science environment](#Deploy-the-data-science-environment)
-5. [Launch data science environment](./Launch-data-science-environment)
-
-**Next Steps**
-
-Once you have provisioned your data science environment, check out the following
-guides for additional technical support.
-
-- [Schedule VM Auto-shutdown](./Implementing-VM-scheduled-auto-shutdown): How to save credits by setting up the VM Auto-shutdown
-- [How to stop your data science environment](./How-to-stop-your-data-science-environment): How to stop your environment and save credits.
-- [How to delete your data science environment](./Deleting-your-data-science-environment): How to remove your environment. You can always re-deploy it to get the latest release.
-- [Cost Management: Azure](./Cost-Management:-Azure): Learn how to get the best out of your credits
-- [Dynamic IP Addresses](./Dynamic-IP-Addresses): Update your _Cube_ config if your IP changes
-- [Code management and collaboration](./Code-Management-and-Collaboration): Tips on how to manage your code and work with others
-- [Download the CSV (result file) from your data science environment](./Download-the-CSV-(result-file)-from-your-data-science-environment): Download from Jupyter
-- [Upload Infrared Linescan into the data science environment](./Upload-Infrared-Linescan-into-the-data-science-environment): Upload to Jupyter
+1. [Learn about Microsoft Azure](#learn-about-microsoft-azure)
+1. [Setting up an account](#setting-up-an-account)
+1. [Creating an SSH key](#creating-an-ssh-key)
+1. [Deploy data science environment](#Deploy-the-data-science-environment)
+1. [Launch data science environment](./Launch-data-science-environment)
+1. [Next steps](#Next-Steps)
 
 # Learn about Microsoft Azure
 
 If you are new to Microsoft Azure, the following resources are a great place to
-familiarise yourself with the basic concepts.
+familiarise yourself with the basic concepts. They are entirely optional, but recommended.
 
 [Microsoft Learn](https://docs.microsoft.com/en-us/learn/) is a free,
 interactive, hands-on training platform that helps developing technical skills
@@ -69,13 +56,13 @@ Setting up budget alerts early is crucial to make sure to stay within budget.
 If you are a student you may be eligible to create an account an receive a $100
 credit without the need for a credit card!
 
-Head to [Azure for students](https://azure.microsoft.com/en-au/free/students/)
+Head to [Azure for Students](https://azure.microsoft.com/en-au/free/students/)
 to find out more.
 
 ## Free Azure account with a credit card
 
 For non-students, you can sign up for a new Azure subscription with a credit
-card and receive a $280 credit.
+card and receive a US$200 credit.
 
 Head to [Azure free](https://azure.microsoft.com/en-au/free/) to find out more.
 
@@ -167,3 +154,18 @@ Click in " **Go to Resource Group**" and you will be able to see the complete so
 _Note:_ _After clicking this button, the Resource Group "cubeinbox" will be launched with all the solution deployed:_
 
 ![](images/21.png)
+
+# Next Steps
+
+Once you have provisioned your data science environment, check out the following
+technical guides
+
+- [Cost Management: Azure](./Cost-Management:-Azure): Learn how to get the best out of your credits
+- [How to stop your data science environment](./How-to-stop-your-data-science-environment): How to stop your environment and save credits.
+- [How to delete your data science environment](./Deleting-your-data-science-environment): How to remove your environment. You can always re-deploy it to get the latest release.
+- [Schedule VM Auto-shutdown](./Implementing-VM-scheduled-auto-shutdown): How to save credits by setting up the VM Auto-shutdown
+- [Dynamic IP Addresses](./Dynamic-IP-Addresses): Update your _Cube_ config if your IP changes
+- [Code management and collaboration](./Code-Management-and-Collaboration): Tips on how to manage your code and work with others
+- [Download the CSV (result file) from your data science environment](./Download-the-CSV-(result-file)-from-your-data-science-environment): Download from Jupyter
+- [Upload Infrared Linescan into the data science environment](./Upload-Infrared-Linescan-into-the-data-science-environment): Upload to Jupyter
+
