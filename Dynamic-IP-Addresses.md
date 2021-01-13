@@ -18,5 +18,5 @@ If you have trouble accessing the environment, make first sure that you are not 
 
 ![](images/33.png)
 
-6. Wait a few seconds and reload your browser minute. 
+6. Wait a few seconds and reload your browser. 
 
