@@ -1,10 +1,10 @@
 ### Deployment fails
 
-If you deployment fails with `"code":"DeploymentFailed"` and `"code":"ConflictingUserInput"` have a closer look at the entire error message. Should the error message contain the following: 
+If your deployment fails with `"code":"DeploymentFailed"` and `"code":"ConflictingUserInput"`, have a closer look at the entire error message. Should the error message contain the following: 
 
     Disk DatadiskCubeInABox already exists in resource group EY-DATACHALLENGE.
 
-then you an old disk from a previous deployment is left over and Azure refuses to overwrite this with a new deployment. Simply delete this disk first in the Azure Portal (search for `Disk` and delete the one called `DatadiskCubeInABox`).
+then an old disk from a previous deployment is left over and Azure refuses to overwrite it. Simply delete this disk first in the Azure Portal (search for `Disk` and delete the one called `DatadiskCubeInABox`) and try again to deploy a new environment.
 
 ### Jupyter notebook doesn't load / website can't be reached
 
