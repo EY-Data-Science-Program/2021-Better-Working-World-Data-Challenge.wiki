@@ -59,6 +59,7 @@ credit without the need for a credit card!
 
 Head to [Azure for Students](https://azure.microsoft.com/en-au/free/students/)
 to find out more.
+Access the FAQ to [Azure for Students](https://azure.microsoft.com/en-au/free/free-account-students-faq/) to understand the Student registration process.
 
 ## Free Azure account with a credit card
 
