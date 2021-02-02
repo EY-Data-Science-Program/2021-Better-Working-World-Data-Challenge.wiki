@@ -67,8 +67,6 @@ The VM size is hardcoded above. See `az vm list-sizes -l $LOC` for more options.
 
 Next we'll install the Opendatacube libraries into their own Conda environment and register the kernel with Jupyter as "Python (Datacube)". This is best done by using the portal: log into the AML workspace, click on Compute and then open a Terminal in the newly created VM. 
 
-**Note** you will have to create this environment for every new VM.
-
     conda create -y --name datacube python=3.6.9 pip ipykernel
     conda activate datacube
     conda install -y -c anaconda psycopg2
@@ -77,8 +75,12 @@ Next we'll install the Opendatacube libraries into their own Conda environment a
       aiobotocore[awscli]==1.1.2 botocore==1.17.44 boto3==1.14.44 \
       odc-apps-dc-tools odc-apps-cloud odc-ui
 
+**Note** you will have to create this environment for every new VM.
+
 
 # Create the PostGIS DB as Azure Container Instance
+
+Back in your previous shell environment create the PostGIS DB as follows:
 
     GISDBNAME=postgis-${RANDOM}
     az container create --resource-group $RG --name $GISDBNAME \
@@ -101,6 +103,8 @@ Note, the POSTGRES environment variables below are set as in `https://github.com
 # Index the data-sets
 
 The datasets served through the PostGIS DB set up above need indexing, but only once! 
+
+Switch back again to the AML terminal and run the commands below.
 
 You will have to change DB_HOSTNAME to the hostname created in the last step.
 
