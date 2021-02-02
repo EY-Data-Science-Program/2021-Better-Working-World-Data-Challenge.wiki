@@ -95,7 +95,7 @@ Save the instance name. It is reused later.
 
 Note, the POSTGRES environment variables below are set as in `https://github.com/opendatacube/cube-in-a-box/blob/master/docker-compose.yml`. 
 
-**WIP** **WARNING**: there is no extra security built in here. Ideally the GIS DB should be deployed in the same vnet as AML (possibly running on Kubernetes rather than ACI)
+**WIP WARNING**: there is no extra security built in here. Ideally the GIS DB should be deployed in the same vnet as AML (possibly running on Kubernetes rather than ACI)
 
 
 # Index the data-sets
@@ -151,3 +151,5 @@ Go back to your AML VM and select Jupyter. Then select `New /Python (Datacube)` 
         'weight': 0.7
       }
     )
+
+**WIP WARNING**: this currently doesn't display a map as expected due to some Javascript errors. See developer tools in your browser for more info.
