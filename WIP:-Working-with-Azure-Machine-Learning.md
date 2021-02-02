@@ -18,7 +18,7 @@ Please note that you will have to reinstall the Opendatacube libraries for every
 
 # Prerequisites
 
-The following assumes that you have the Azure CLI installed and are working in a Bash environment. It furthermore assumes that you have access to an Azure subscription and quotas lifted as needed.
+The following assumes that you have the Azure CLI installed and are working in a Bash environment. It furthermore assumes that you have access to an Azure subscription with quotas lifted as needed.
 
 Please take note of the uppercase variable names. They will be used throughout the steps.
 
