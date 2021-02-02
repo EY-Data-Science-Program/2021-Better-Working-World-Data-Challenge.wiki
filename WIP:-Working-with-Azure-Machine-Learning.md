@@ -65,7 +65,9 @@ The VM size is hardcoded above. See `az vm list-sizes -l $LOC` for more options.
 
 # Install the Opendatacube libraries
 
-Next we'll install the Opendatacube libraries into their own Conda environment and register the kernel with Jupyter as "Python (Datacube)". This is best done by logging into the AML workspace, click on Compute and then open a Terminal in the newly created VM. Note that you will have to create this environment for every new VM.
+Next we'll install the Opendatacube libraries into their own Conda environment and register the kernel with Jupyter as "Python (Datacube)". This is best done by using the portal: log into the AML workspace, click on Compute and then open a Terminal in the newly created VM. 
+
+**Note** you will have to create this environment for every new VM.
 
     conda create -y --name datacube python=3.6.9 pip ipykernel
     conda activate datacube
