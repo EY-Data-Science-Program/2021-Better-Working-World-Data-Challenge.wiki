@@ -11,13 +11,16 @@ The cube-in-a-box is a handy dockerized setup that provides you with a ready to 
 1. Log into Azure and create a resource group
 1. Create the PostGIS DB as Azure Container Instance
 1. Create an AML workspace
-1. Create an AML VM and install the opendatacube libraries.
+1. Create an AML VM 
+1. Install the opendatacube libraries
 1. Index the data-sets
+
+# Prerequisites
+
+The following assumes that you have the Azure CLI installed and are working in a Bash environment. It furthermore assumes that you have access to an Azure subscription and quotas lifted as needed.
 
 
 # Log into Azure and create a resource group
-
-The following assumes that you have the Azure CLI installed and are working in a bash environment. 
 
 First, make sure you are logged in
 
@@ -28,7 +31,6 @@ If needed list the subscriptions available and select the one of interest:
     az account list --output table
     az account set --subscription "My Subscription"
 
-
 Next, create a resource group, which acts as a convenient container for all created resources. Note that we assign a partially random name for the readgroup `RG` here and that the location `LOC` is hardcoded. See `account list-locations --output table` for a list of available locations and pick the one closest to you.
 
     RG=bushfire-challenge-${RANDOM}
@@ -36,8 +38,8 @@ Next, create a resource group, which acts as a convenient container for all crea
     az group create --name $RG --location $LOC
     echo "Created resource group $RG in $LOC"
 
-# Create the PostGIS DB as Azure Container Instance
 
+# Create the PostGIS DB as Azure Container Instance
 
     GISDBNAME=postgis-${RANDOM}
     az container create --resource-group $RG --name $GISDBNAME \
@@ -50,14 +52,98 @@ Next, create a resource group, which acts as a convenient container for all crea
     DB_HOSTNAME="${GISDBNAME}.${LOC}.azurecontainer.io"
     echo "Created GIS DB instance ${DB_HOSTNAME}"
 
+Save the instance name. It is reused later.
+
 Note, the POSTGRES environment variables below are set as in `https://github.com/opendatacube/cube-in-a-box/blob/master/docker-compose.yml`. 
 
-**WARNING**: there is no extra security built in here. Ideally the GIS DB should be deployed in the same vnet as AML (possibly running on Kubernetes rather than ACI)
-
-
+**WIP** **WARNING**: there is no extra security built in here. Ideally the GIS DB should be deployed in the same vnet as AML (possibly running on Kubernetes rather than ACI)
 
 
 # Create an AML workspace
-# Create an AML VM and install the opendatacube libraries.
+
+This can be easily done through the Azure portal as well.
+
+    WSNAME=$RG
+    # install the machine learning extension first
+    az extension add -n azure-cli-ml
+    # create a workspace
+    az ml workspace create -w $WSNAME -g $RG
+
+
+# Create an AML VM 
+
+This can be easily done through the Azure portal as well. Here we only need the VM to demonstrate how to install the Opendatacube libraries and index the database.
+
+    AMLVM=notebookvm${RANDOM}
+    VMSIZE=Standard_DS3_v2
+    az ml computetarget create computeinstance --name $AMLVM \
+      --vm-size  $VMSIZE  -g $RG -w $WSNAME
+
+Note, the VM size is hardcoded above. See `az vm list-sizes -l $LOC` for more options.
+
+
+# Install the Opendatacube libraries
+
+Next we'll install the Opendatacube libraries into their own Conda environment and register the kernel with Jupyter as "Python (Datacube)". This is best done by logging into the AML workspace, click on Compute and then open a Terminal in the newly created VM.
+
+    conda create -y --name datacube python=3.6.9 pip ipykernel
+    conda activate datacube
+    conda install -y -c anaconda psycopg2
+    python -m ipykernel install --user --name datacube --display-name "Python (Datacube)"
+    pip install --extra-index-url="https://packages.dea.ga.gov.au" \
+      aiobotocore[awscli]==1.1.2 botocore==1.17.44 boto3==1.14.44 \
+      odc-apps-dc-tools odc-apps-cloud odc-ui
+
 # Index the data-sets
+
+The datasets served through the PostGIS DB set up above need indexing, but only once! 
+
+You will have to change DB_HOSTNAME to the hostname created in the last step.
+
+    sudo su - 
+    export DB_HOSTNAME="postgis-4636.southeastasia.azurecontainer.io";# modify according to you env
+    export DB_PASSWORD="opendatacubepassword"
+    export DB_USERNAME="opendatacube"
+    export DB_DATABASE="opendatacube"
+
+    conda activate datacube
+    wget -nd https://raw.githubusercontent.com/EY-Data-Science-Program/2020-bushfire-challenge/main/install-cube.sh
+    cat install-cube.sh | sed -e 's,docker-compose exec -T jupyter ,,' | sed -e 's, /scripts, /opt/odc/scripts,' | grep -v docker > install-cube-mod.sh
+    sudo bash ./install-cube-mod.sh secretpassword false
+    rm -f install-cube.sh install-cube-mod.sh
+
+Note, the POSTGRES environment variables below are set as in `https://github.com/opendatacube/cube-in-a-box/blob/master/docker-compose.yml`. The script that's being modified here on the fly, is using the original cube-in-a-box setup script but we remove any Docker references, which are not needed in the AML setup.
+
+**WIP WARNING** Github access above will fail as long as the repo is private.
+
 # Test the setup
+
+Go back to your AML VM and select Jupyter. Then select `New /Python (Datacube)` and enter the code below. Note that you will have to change DB_HOSTNAME to the hostname created in the last step.
+
+
+    import datacube
+    print(datacube.__version__)
+
+    from odc.ui import DcViewer
+    from datacube import Datacube
+
+    import os 
+    os.environ['DB_HOSTNAME']="postgis-4636.southeastasia.azurecontainer.io";# modify according to you env
+    os.environ['DB_USERNAME']="opendatacube"
+    os.environ['DB_PASSWORD']="opendatacubepassword"
+    os.environ['DB_DATABASE']="opendatacube"
+
+    dc = Datacube()
+    DcViewer(
+      dc, 
+      time='2019-01-01',
+      zoom=5,
+      center=(-38, 142),
+      height='500px', width='800px',
+      products='non-empty',
+      style={
+        'fillOpacity': 0.05,
+        'color': 'teal',
+        'weight': 0.7
+      }
+    )
