@@ -6,7 +6,7 @@ The following is a technical description of how to set up an opendatacube/cube-i
 
 # Overview
 
-The cube-in-a-box is a handy dockerized setup that provides you with a ready to go environment. Running this in AML requires a few manual steps, that install and set up all components separately.
+The cube-in-a-box is a dockerized setup that provides you with a ready to go environment consisting of a PostGIS database and a Conda environment with preinstalled Opendatacube libraries. To emulate this in AML, a few manual installation steps are required that set up all components separately.
 
 1. Log into Azure and create a resource group
 1. Create an AML workspace and a VM 
@@ -65,7 +65,7 @@ The VM size is hardcoded above. See `az vm list-sizes -l $LOC` for more options.
 
 # Install the Opendatacube libraries
 
-Next we'll install the Opendatacube libraries into their own Conda environment and register the kernel with Jupyter as "Python (Datacube)". This is best done by using the portal: log into the AML workspace, click on Compute and then open a Terminal in the newly created VM. 
+Next we'll install the Opendatacube libraries into their own Conda environment and register the kernel with Jupyter as "Python (Datacube)". This has to be done on the Notebook VM itself and is best done by using the portal: log into the AML workspace, click on Compute and then open a Terminal in the newly created VM. This will open a browser-based terminal on your notebook VM.
 
     conda create -y --name datacube python=3.6.9 pip ipykernel
     conda activate datacube
@@ -80,7 +80,7 @@ Next we'll install the Opendatacube libraries into their own Conda environment a
 
 # Create the PostGIS DB as Azure Container Instance
 
-Back in your previous shell environment create the PostGIS DB as follows:
+Back in your previous shell environment (not in the notebook VM) create the PostGIS database as follows:
 
     GISDBNAME=postgis-${RANDOM}
     az container create --resource-group $RG --name $GISDBNAME \
@@ -156,4 +156,6 @@ Go back to your AML VM and select Jupyter. Then select `New /Python (Datacube)` 
       }
     )
 
-**WIP WARNING**: this currently doesn't display a map as expected due to some Javascript errors. See developer tools in your browser for more info.
+**WIP WARNING**: this currently doesn't display a map as expected due to the Javascript errors below. See developer tools in your browser for more info. 
+
+    GET https://notebookvm2712 require.js?v=... GET https://notebookvm...azureml.ms/static/jupyter-leaflet.js?v=20210202085432 net::ERR_ABORTED 404
