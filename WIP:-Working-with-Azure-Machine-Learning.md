@@ -1,6 +1,6 @@
 # Azure Machine Learning
 
-Azure Machine Learning (AML) is a cloud-based environment you can use to train, deploy, automate, manage, and track ML models. The environment offers integration with auto-scaling compute clusters, Jupyter notebooks, your favourite frameworks like Scikit-learn, XGBoost, PyTorch, TensorFlow etc. It has a variety of services built-in from drag-and-drop user interfaces over AutoML to MLOps functionalities. Read more about at [docs.microsoft.com](https://docs.microsoft.com/en-us/azure/machine-learning/overview-what-is-azure-ml) and try it first hand in a free, sandboxed learning environment at [Microsoft Learn](https://docs.microsoft.com/en-us/learn/paths/build-ai-solutions-with-azure-ml-service/).
+Azure Machine Learning (AML) is a cloud-based environment you can use to train, deploy, automate, manage, and track ML models. The environment offers integration with auto-scaling compute clusters, Jupyter notebooks, your favourite frameworks like Scikit-learn, XGBoost, PyTorch, TensorFlow etc. It has a variety of services built in from drag-and-drop user interfaces over AutoML to MLOps functionalities. Read more about at [docs.microsoft.com](https://docs.microsoft.com/en-us/azure/machine-learning/overview-what-is-azure-ml) and try it first-hand in a free, sandboxed learning environment at [Microsoft Learn](https://docs.microsoft.com/en-us/learn/paths/build-ai-solutions-with-azure-ml-service/).
 
 The following is a technical description of how to set up an opendatacube/cube-in-a-box environment in AML. 
 
@@ -9,15 +9,18 @@ The following is a technical description of how to set up an opendatacube/cube-i
 The cube-in-a-box is a handy dockerized setup that provides you with a ready to go environment. Running this in AML requires a few manual steps, that install and set up all components separately.
 
 1. Log into Azure and create a resource group
+1. Create an AML workspace and a VM 
+1. Install the Opendatacube libraries
 1. Create the PostGIS DB as Azure Container Instance
-1. Create an AML workspace
-1. Create an AML VM 
-1. Install the opendatacube libraries
 1. Index the data-sets
+
+Please note that you will have to reinstall the Opendatacube libraries for every new VM that you create. Also note that the indexing step only has to be executed once.
 
 # Prerequisites
 
 The following assumes that you have the Azure CLI installed and are working in a Bash environment. It furthermore assumes that you have access to an Azure subscription and quotas lifted as needed.
+
+Please take note of the uppercase variable names. They will be used throughout the steps.
 
 
 # Log into Azure and create a resource group
@@ -39,6 +42,40 @@ Next, create a resource group, which acts as a convenient container for all crea
     echo "Created resource group $RG in $LOC"
 
 
+# Create an AML workspace and a VM
+
+This can be easily done through the Azure portal as well.
+
+    WSNAME=$RG
+    # install the machine learning extension first
+    az extension add -n azure-cli-ml
+    # create a workspace
+    az ml workspace create -w $WSNAME -g $RG
+
+
+Creating a VM can be also be easily done through the Azure portal.
+
+    AMLVM=notebookvm${RANDOM}
+    VMSIZE=Standard_DS3_v2
+    az ml computetarget create computeinstance --name $AMLVM \
+      --vm-size  $VMSIZE  -g $RG -w $WSNAME
+
+The VM size is hardcoded above. See `az vm list-sizes -l $LOC` for more options.
+
+
+# Install the Opendatacube libraries
+
+Next we'll install the Opendatacube libraries into their own Conda environment and register the kernel with Jupyter as "Python (Datacube)". This is best done by logging into the AML workspace, click on Compute and then open a Terminal in the newly created VM. Note that you will have to create this environment for every new VM.
+
+    conda create -y --name datacube python=3.6.9 pip ipykernel
+    conda activate datacube
+    conda install -y -c anaconda psycopg2
+    python -m ipykernel install --user --name datacube --display-name "Python (Datacube)"
+    pip install --extra-index-url="https://packages.dea.ga.gov.au" \
+      aiobotocore[awscli]==1.1.2 botocore==1.17.44 boto3==1.14.44 \
+      odc-apps-dc-tools odc-apps-cloud odc-ui
+
+
 # Create the PostGIS DB as Azure Container Instance
 
     GISDBNAME=postgis-${RANDOM}
@@ -58,41 +95,6 @@ Note, the POSTGRES environment variables below are set as in `https://github.com
 
 **WIP** **WARNING**: there is no extra security built in here. Ideally the GIS DB should be deployed in the same vnet as AML (possibly running on Kubernetes rather than ACI)
 
-
-# Create an AML workspace
-
-This can be easily done through the Azure portal as well.
-
-    WSNAME=$RG
-    # install the machine learning extension first
-    az extension add -n azure-cli-ml
-    # create a workspace
-    az ml workspace create -w $WSNAME -g $RG
-
-
-# Create an AML VM 
-
-This can be easily done through the Azure portal as well. Here we only need the VM to demonstrate how to install the Opendatacube libraries and index the database.
-
-    AMLVM=notebookvm${RANDOM}
-    VMSIZE=Standard_DS3_v2
-    az ml computetarget create computeinstance --name $AMLVM \
-      --vm-size  $VMSIZE  -g $RG -w $WSNAME
-
-Note, the VM size is hardcoded above. See `az vm list-sizes -l $LOC` for more options.
-
-
-# Install the Opendatacube libraries
-
-Next we'll install the Opendatacube libraries into their own Conda environment and register the kernel with Jupyter as "Python (Datacube)". This is best done by logging into the AML workspace, click on Compute and then open a Terminal in the newly created VM.
-
-    conda create -y --name datacube python=3.6.9 pip ipykernel
-    conda activate datacube
-    conda install -y -c anaconda psycopg2
-    python -m ipykernel install --user --name datacube --display-name "Python (Datacube)"
-    pip install --extra-index-url="https://packages.dea.ga.gov.au" \
-      aiobotocore[awscli]==1.1.2 botocore==1.17.44 boto3==1.14.44 \
-      odc-apps-dc-tools odc-apps-cloud odc-ui
 
 # Index the data-sets
 
