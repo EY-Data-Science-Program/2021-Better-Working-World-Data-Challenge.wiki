@@ -34,7 +34,7 @@ If needed list the subscriptions available and select the one of interest:
     az account list --output table
     az account set --subscription "My Subscription"
 
-Next, create a resource group, which acts as a convenient container for all created resources. Note that we assign a partially random name for the readgroup `RG` here and that the location `LOC` is hardcoded. See `account list-locations --output table` for a list of available locations and pick the one closest to you.
+Next, create a resource group, which acts as a convenient container for all created resources. Note that we assign a partially random name for the readgroup `RG` here and that the location `LOC` is hardcoded. See `az account list-locations --output table` for a list of available locations and pick the one closest to you.
 
     RG=bushfire-challenge-${RANDOM}
     LOC=southeastasia;
