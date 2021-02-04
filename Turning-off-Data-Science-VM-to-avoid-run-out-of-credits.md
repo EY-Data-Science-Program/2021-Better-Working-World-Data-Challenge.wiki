@@ -1,4 +1,4 @@
-This section will teach you how to implement an auto-shutdown of your VM at specific times, e.g. at each night. This helps you to save credits because VMs that are shut down are not charged on Azure. 
+This section will teach you how to turn off Data Science VM to avoid run out of credits by implementing an auto-shutdown of your VM at specific times, e.g. after your work. This helps you to save credits because VMs that are shut down are not charged on Azure. The time might vary from person to person so we will make it open about the time that works for you but we strongly recommend you to apply that.
 
 
 ## Step 1. In your &#39;Cube InABox&#39; VM click in &#39;Auto-shutdown&#39;:
