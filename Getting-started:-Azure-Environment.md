@@ -112,7 +112,6 @@ Make sure you [have an Azure account](#setting-up-an-account) and are logged in
 to the [Azure Portal](https://portal.azure.com), then go ahead and click the
 link below:
 
-[![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FEY-Data-Science-Program%2F2020-bushfire-challenge%2Fmain%2Fcube-in-a-box-dea-azurerm.json)
 [![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FEY-Data-Science-Program%2F2020-bushfire-challenge%2Fmain%2Fcube-in-a-box-dea-azurerm.json%3Ftoken%3DAAZONZQ6U62MAAZ6M35TSADAERRPU)
 
 This will launch the deployment. You will be prompted for several parameters to
