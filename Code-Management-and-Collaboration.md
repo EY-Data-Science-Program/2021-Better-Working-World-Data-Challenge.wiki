@@ -1,1 +1,45 @@
+# Introduction
+
+This page describes the use of Git for this challenge and how it can help
+individuals and, in particular, teams coordinate and share their solutions and
+work.
+
+If you are participating in this challenge with other individuals, or your
+making use of multiple environments (e.g. some work on your local computer,
+some in an Azure environment), you almost certainly want to use version control
+to synchronise between people and platforms.
+
+
+# What is Version Control?
+
+When working with code, it is often a good idea to use some form of Source Code
+Management (SCM, also referred to as version control). SCM tools are used to
+track what was changed, when it was changed, why (as long as the author
+provides a reason!) and by whom.
+
+These capabilities are most useful when multiple people are collaborating on
+the same code project. They allow teams to safely work on the same files, to
+share and merge their code, compare versions, rollback to old versions, manage
+concurrenct branches of work and lots more.
+
+
+# Learning Git
+
+So you're likely reading this wiki on GitHub. GitHub is a hosting service for
+Git repositories. Git is one of various version control systems, generally the
+most popular. A repository is basically a folder of files that is being
+tracked.
+
+There are plenty resources to learn the basics of using Git, some good ones are
+listed below.
+
+- [The Git Book][1]: Official book on git. Chapter one provides a detailed
+  history and rationale plus installation instructions, Chapter two covers the
+  basics.
+
+
+# Cube-in-a-box Quickstart
+
 TBC
+
+[1]: https://git-scm.com/book/en/v2
