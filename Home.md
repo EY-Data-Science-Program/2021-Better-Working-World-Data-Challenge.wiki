@@ -32,4 +32,4 @@ handling bushfires.
 
 - Read about bushfire analysis (link TBC)
 - [Read about the Open Data Cube](https://medium.com/opendatacube/what-is-open-data-cube-805af60820d7)
-- [Deploy to Azure](./1a.-Getting-started:-Azure-Environment)
+- [Deploy to Azure](./1a-Getting-started:-Azure-Environment)
