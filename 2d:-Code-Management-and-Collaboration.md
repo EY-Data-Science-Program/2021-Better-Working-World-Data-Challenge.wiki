@@ -19,8 +19,8 @@ provides a reason!) and by whom.
 
 These capabilities are most useful when multiple people are collaborating on
 the same code project. They allow teams to safely work on the same files, to
-share and merge their code, compare versions, rollback to old versions, manage
-concurrenct branches of work and lots more.
+share and merge their code, compare versions, rollback to old versions, manage backups, manage
+concurrent branches of work and lots more.
 
 
 # Learning Git
@@ -39,6 +39,6 @@ listed below.
 - [Visualising Git]( http://git-school.github.io/visualizing-git/ ) again by GitHub. This is an excellent resource to help you get your HEAD around all concepts in git, especially branching and merging. Try all the basic commands in its interactive terminal and watch the Git tree grow!
 
 
-# Cube-in-a-box Quickstart
+# EY Data Science Challenge Quickstart
 
 TBC
