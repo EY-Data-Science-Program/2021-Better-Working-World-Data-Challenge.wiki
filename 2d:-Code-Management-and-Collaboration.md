@@ -33,13 +33,12 @@ tracked.
 There are plenty resources to learn the basics of using Git, some good ones are
 listed below.
 
-- [The Git Book][1]: Official book on git. Chapter one provides a detailed
-  history and rationale plus installation instructions, Chapter two covers the
-  basics.
+- [The Git Book](https://git-scm.com/book/en/v2): Official book on git. Chapter one provides a detailed history and rationale plus installation instructions, Chapter two covers the basics.
+- [The Git Handbook]( https://guides.github.com/introduction/git-handbook/ ) by Github. This covers basic Git commands and explains how GitHub fits into the picture.
+- [What is Git?]( https://www.atlassian.com/git/tutorials/what-is-git): a Git tutorial by Atlassian. Atlassian also provide a [cheat sheet](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet) which can prove invaluable for Git users at any level.
+- [Visualising Git]( http://git-school.github.io/visualizing-git/ ) again by GitHub. This is an excellent resource to help you get your HEAD around all concepts in git, especially branching and merging. Try all the basic commands in its interactive terminal and watch the Git tree grow!
 
 
 # Cube-in-a-box Quickstart
 
 TBC
-
-[1]: https://git-scm.com/book/en/v2
