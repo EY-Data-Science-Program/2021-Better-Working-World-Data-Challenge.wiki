@@ -41,4 +41,6 @@ listed below.
 
 # EY Data Science Challenge Quickstart
 
-TBC
+### Creating a Repository in GitHub
+•	Login to GitHub with your username and password. If you don’t have one, please sign up. After logging on, create new repository in GitHub by clicking on ‘New button’ as highlighted in the picture below.
+
