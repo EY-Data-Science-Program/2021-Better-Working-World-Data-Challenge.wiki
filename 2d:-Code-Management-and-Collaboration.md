@@ -41,7 +41,8 @@ listed below.
 
 # EY Data Science Challenge Quickstart
 
-### Creating a Repository in GitHub
+###  _**Creating a Repository in GitHub**_
+
 •	Login to GitHub with your username and password. If you don’t have one, please sign up. After logging on, create new repository in GitHub by clicking on ‘New button’ as highlighted in the picture below.
 
 ![image](https://user-images.githubusercontent.com/79289948/109950288-7765e200-7d30-11eb-9872-7dd3ddb2879d.png)
@@ -54,7 +55,7 @@ listed below.
 
 ![image](https://user-images.githubusercontent.com/79289948/109960338-c285f200-7d3c-11eb-99db-902f992ccd18.png)
 
-### Setup Git on your Virtual Machine
+### _**Setup Git on your Virtual Machine**_
 
 •	Launch Jupyter notebook (in VM) by entering the public domain IP in your browser.  Open Terminal by clicking on the ‘New’ button on the right and then selecting ‘Terminal’.
 
@@ -71,7 +72,7 @@ listed below.
 
 
 
-### Clone Repository
+### _**Clone Repository**_
 
 •	Let’s clone the GitHub repository on our VM by running following on the terminal. The below command will create TeamZ_Repository directory on our Virtual machine which is linked to username/ TeamZ_Repository on GitHub.
 
@@ -90,7 +91,7 @@ Please note that the https link of the repository to be cloned is taken from Git
 ![image](https://user-images.githubusercontent.com/79289948/109961619-4e4c4e00-7d3e-11eb-9480-be28d6fce42b.png)
 
 
-### Push Notebooks to GitHub
+### _**Push Notebooks to GitHub**_
 
 •	Our repository TeamZ_repository is empty initially. Let’s assume you create some code in a new notebook:  TeamZ_repository/AnalysisCode1.ipynb in the virtual Machine. You can push this notebook to Github by following commands: 
 
