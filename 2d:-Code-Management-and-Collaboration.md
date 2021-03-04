@@ -44,3 +44,9 @@ listed below.
 ### Creating a Repository in GitHub
 •	Login to GitHub with your username and password. If you don’t have one, please sign up. After logging on, create new repository in GitHub by clicking on ‘New button’ as highlighted in the picture below.
 
+![image](https://user-images.githubusercontent.com/79289948/109950288-7765e200-7d30-11eb-9872-7dd3ddb2879d.png)
+
+•	A new page appears. Type in a repository name and description. Remember to make the repository private so that only your teammates have access to your code. Finally click on ‘Create Repository button’ at the bottom of the page.
+
+
+
