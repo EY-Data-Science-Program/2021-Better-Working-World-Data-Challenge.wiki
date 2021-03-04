@@ -54,5 +54,61 @@ listed below.
 
 ![image](https://user-images.githubusercontent.com/79289948/109960338-c285f200-7d3c-11eb-99db-902f992ccd18.png)
 
+### Setup Git on your Virtual Machine
+
+•	Launch Jupyter notebook (in VM) by entering the public domain IP in your browser.  Open Terminal by clicking on the ‘New’ button on the right and then selecting ‘Terminal’.
+
+![image](https://user-images.githubusercontent.com/79289948/109960655-2ad4d380-7d3d-11eb-88d9-0a6291507f5e.png)
+
+•	Once the terminal is open, Setup your name & email in git by running following commands on terminal
+
+![image](https://user-images.githubusercontent.com/79289948/109960746-4809a200-7d3d-11eb-9ada-c8e69de2a9d0.png)
+
+
+•	Connect your git client with GitHub by caching your password. Running the following in the command line will store your credentials:
+
+![image](https://user-images.githubusercontent.com/79289948/109960872-65d70700-7d3d-11eb-870a-e68678a770e4.png)
+
+
+
+### Clone Repository
+
+•	Let’s clone the GitHub repository on our VM by running following on the terminal. The below command will create TeamZ_Repository directory on our Virtual machine which is linked to username/ TeamZ_Repository on GitHub.
+
+![image](https://user-images.githubusercontent.com/79289948/109961056-974fd280-7d3d-11eb-916b-3c8fb33105dd.png)
+
+When prompted, please enter your username and password for your GitHub account.
+
+![image](https://user-images.githubusercontent.com/79289948/109961126-ad5d9300-7d3d-11eb-866c-da86f5bc3d5f.png)
+
+Please note that the https link of the repository to be cloned is taken from GitHub by clicking on the green button ‘code’:
+
+![image](https://user-images.githubusercontent.com/79289948/109961401-0cbba300-7d3e-11eb-8de4-60685c48da00.png)
+
+•	After this step, you would be able to see TeamZ_Repository in your Virtual machine tree. This can be your working repository or folder where you put your codes.
+
+![image](https://user-images.githubusercontent.com/79289948/109961619-4e4c4e00-7d3e-11eb-9480-be28d6fce42b.png)
+
+
+### Push Notebooks to GitHub
+
+•	Our repository TeamZ_repository is empty initially. Let’s assume you create some code in a new notebook:  TeamZ_repository/AnalysisCode1.ipynb in the virtual Machine. You can push this notebook to Github by following commands: 
+
+![image](https://user-images.githubusercontent.com/79289948/109961765-7b006580-7d3e-11eb-887a-be8739b28919.png)
+
+This tells the VM git client to start tracking the file. Git status command tells which files are being tracked as shown in picture below.
+
+![image](https://user-images.githubusercontent.com/79289948/109961882-a71be680-7d3e-11eb-92db-7398c0e4a048.png)
+
+You can see that AnalysisCode1.ipynb is under “Changes to be committed” so it’s being tracked by our git client (in this case it is on our Virtual Machine). 
+
+•	Next commit the changes using the below command. Commit simply creates a checkpoint (or version) that you can revert back to at any time. 
+
+![image](https://user-images.githubusercontent.com/79289948/109962173-fc57f800-7d3e-11eb-802a-dc4ffaa2a0dd.png)
+
+
+
+
+
 
 
