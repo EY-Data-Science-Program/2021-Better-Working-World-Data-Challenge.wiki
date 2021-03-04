@@ -106,6 +106,10 @@ You can see that AnalysisCode1.ipynb is under “Changes to be committed” so i
 
 ![image](https://user-images.githubusercontent.com/79289948/109962173-fc57f800-7d3e-11eb-802a-dc4ffaa2a0dd.png)
 
+•	Now finally push this commit to GitHub using the command below. When prompted, please enter your github username and password.
+
+![image](https://user-images.githubusercontent.com/79289948/109962516-640e4300-7d3f-11eb-8830-aa2985847af8.png)
+
 
 
 
