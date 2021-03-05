@@ -1,3 +1,19 @@
-# 2021 Better Working World Data Challenge
+# Better Working World Data Challenge
 
-Insert approved content
+## Welcome!
+
+This github repository has been created for participants in the Better Working World Data Challenge. The repository contains code and documentation used to set up and manage an analysis environment for completing the Challenge. For more information on the Challenge itself, see the Welcome Booklet <here>.
+
+## Contents
+
+EY has been working closely with Geoscience Australia and Microsoft to provide a suitable environment for developing your solution to the Challenge. Check out the menu on the right to deploy your very own instance of the environment.
+
+* Section 1 covers getting set up with your analysis environment. This means creating the place where you will write your code and work on your solution to the Challenge. You have a couple of options depending on your preferred infrastructure. We recommend going with Azure.
+
+* Section 2 covers using your environment, some best practices for teaming and competing in the Challenge.
+
+* Section 3 covers managing your environment, including cost and resource management. This section is especially useful if you are using Azure.
+
+* Section 4 covers troubleshooting. We’ll be continuously updating this section throughout the Challenge so check back here if you have any infrastructure or deployment related issues.
+
+* Section 5 covers some additional options for advanced users. If you want to use services such as Azure Machine Learning, or do large file transfers to or from your environment check out this section.
