@@ -43,11 +43,11 @@ listed below.
 
 ###  _**Creating a Repository in GitHub**_
 
-•	Login to GitHub with your username and password. If you don’t have one, please sign up. After logging on, create new repository in GitHub by clicking on ‘New button’ as highlighted in the picture below.
+•	Login to GitHub with your username and password. If you don’t have one, please sign up. After logging on, create a new repository in GitHub by clicking on ‘New’ button as highlighted in the picture below.
 
 ![image](https://user-images.githubusercontent.com/79289948/109950288-7765e200-7d30-11eb-9872-7dd3ddb2879d.png)
 
-•	A new page appears. Type in a repository name and description. Remember to make the repository private so that only your teammates have access to your code. Finally click on ‘Create Repository button’ at the bottom of the page.
+•	A new page appears. Type in a repository name and description. Remember to make the repository private so that only your teammates have access to your code. Finally click on ‘Create Repository’ button at the bottom of the page.
 
 ![image](https://user-images.githubusercontent.com/79289948/109960193-9bc7bb80-7d3c-11eb-9477-0f036aee261d.png)
 
@@ -57,11 +57,11 @@ listed below.
 
 ### _**Setup Git on your Virtual Machine**_
 
-•	Launch Jupyter notebook (in VM) by entering the public domain IP in your browser.  Open Terminal by clicking on the ‘New’ button on the right and then selecting ‘Terminal’.
+•	Launch Jupyter notebooks (in your VM) by entering the public domain IP in your browser.  Open a new Terminal windows by clicking on the ‘New’ button on the right and then selecting ‘Terminal’.
 
 ![image](https://user-images.githubusercontent.com/79289948/109960655-2ad4d380-7d3d-11eb-88d9-0a6291507f5e.png)
 
-•	Once the terminal is open, Setup your name & email in git by running following commands on terminal
+•	Once the terminal is open, setup your name & email in git by running following commands on terminal
 
 ![image](https://user-images.githubusercontent.com/79289948/109960746-4809a200-7d3d-11eb-9ada-c8e69de2a9d0.png)
 
@@ -86,24 +86,24 @@ Please note that the https link of the repository to be cloned is taken from Git
 
 ![image](https://user-images.githubusercontent.com/79289948/109961401-0cbba300-7d3e-11eb-8de4-60685c48da00.png)
 
-•	After this step, you would be able to see TeamZ_Repository in your Virtual machine tree. This can be your working repository or folder where you put your codes.
+•	After this step, you would be able to see TeamZ_Repository in your Virtual machine tree. This can be your working repository or folder where you put any codes you would like to manage via Github.
 
 ![image](https://user-images.githubusercontent.com/79289948/109961619-4e4c4e00-7d3e-11eb-9480-be28d6fce42b.png)
 
 
 ### _**Push Notebooks to GitHub**_
 
-•	Our repository TeamZ_repository is empty initially. Let’s assume you create some code in a new notebook:  TeamZ_repository/AnalysisCode1.ipynb in the virtual Machine. You can push this notebook to Github by following commands: 
+•	Our repository TeamZ_repository is empty initially. Let’s assume you create some code in a new notebook:  `TeamZ_repository/AnalysisCode1.ipynb` in the virtual Machine. You can push this notebook to Github by following commands: 
 
 ![image](https://user-images.githubusercontent.com/79289948/109961765-7b006580-7d3e-11eb-887a-be8739b28919.png)
 
-This tells the VM git client to start tracking the file. Git status command tells which files are being tracked as shown in picture below.
+This tells the VM git client to start tracking the file. `git status` command tells which files are being tracked as shown in picture below.
 
 ![image](https://user-images.githubusercontent.com/79289948/109961882-a71be680-7d3e-11eb-92db-7398c0e4a048.png)
 
-You can see that AnalysisCode1.ipynb is under “Changes to be committed” so it’s being tracked by our git client (in this case it is on our Virtual Machine). 
+You can see that AnalysisCode1.ipynb is under `Changes to be committed` so it’s being tracked by our git client (in this case it is on our Virtual Machine). 
 
-•	Next commit the changes using the below command. Commit simply creates a checkpoint (or version) that you can revert back to at any time. 
+•	Next use `git commit` to commit the changes using the below command. Commit simply creates a checkpoint (or version) that you can revert back to at any time. It is best practice to leave a comment describing the what the changes in this version are, and who made them (your name).
 
 ![image](https://user-images.githubusercontent.com/79289948/109962173-fc57f800-7d3e-11eb-802a-dc4ffaa2a0dd.png)
 
