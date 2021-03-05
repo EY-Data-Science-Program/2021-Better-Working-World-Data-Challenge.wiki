@@ -51,7 +51,7 @@ listed below.
 
 ![image](https://user-images.githubusercontent.com/79289948/109960193-9bc7bb80-7d3c-11eb-9477-0f036aee261d.png)
 
-•	Inviting your teammates to collaborate: Navigate to the main page of the repository you have created. Under your repository name, click Settings. In the left sidebar, click Manage access. Click Invite a collaborator.
+•	Inviting your teammates to collaborate: Navigate to the main page of the repository you have created. Under your repository name, click Settings. In the left sidebar, click Manage access. Click ‘Invite a collaborator’.
 
 ![image](https://user-images.githubusercontent.com/79289948/109960338-c285f200-7d3c-11eb-99db-902f992ccd18.png)
 
