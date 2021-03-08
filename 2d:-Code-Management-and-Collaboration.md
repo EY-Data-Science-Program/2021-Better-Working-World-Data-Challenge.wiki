@@ -74,7 +74,7 @@ listed below.
 
 ### _**Clone Repository**_
 
-•	Let’s clone the GitHub repository on our VM by running following on the terminal. The below command will create TeamZ_Repository directory on our Virtual machine which is linked to username/ TeamZ_Repository on GitHub.
+•	Let’s clone the GitHub repository on our VM by running following on the terminal. The below command will create TeamZ_Repository directory on our Virtual machine which is linked to username/ TeamZ_Repository on GitHub. It will also clone any files that may be inside the folder. This way you can also access your teammate's files.
 
 ![image](https://user-images.githubusercontent.com/79289948/109961056-974fd280-7d3d-11eb-916b-3c8fb33105dd.png)
 
@@ -110,6 +110,7 @@ You can see that AnalysisCode1.ipynb is under `Changes to be committed` so it’
 •	Now finally push this commit to GitHub using the command below. When prompted, please enter your github username and password.
 
 ![image](https://user-images.githubusercontent.com/79289948/109962516-640e4300-7d3f-11eb-8830-aa2985847af8.png)
+
 
 
 
