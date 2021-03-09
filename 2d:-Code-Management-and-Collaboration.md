@@ -112,7 +112,7 @@ You can see that AnalysisCode1.ipynb is under `Changes to be committed` so it’
 ![image](https://user-images.githubusercontent.com/79289948/109962516-640e4300-7d3f-11eb-8830-aa2985847af8.png)
 
 
-
+Now your code is stored as a version in your team's Github repository. As you and your teammates work, if you wish to get the latest committed changes made by your teammates, follow the instructions above under "Clone Repository" again to refresh the files in your environment.
 
 
 
