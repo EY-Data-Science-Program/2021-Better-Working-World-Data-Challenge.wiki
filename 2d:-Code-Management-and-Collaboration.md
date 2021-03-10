@@ -4,7 +4,7 @@ This page describes the use of Git for this challenge and how it can help
 individuals and, in particular, teams coordinate and share their solutions and
 work.
 
-If you are participating in this challenge with other individuals, or your
+If you are participating in this challenge with other individuals, or you're
 making use of multiple environments (e.g. some work on your local computer,
 some in an Azure environment), you almost certainly want to use version control
 to synchronise between people and platforms.
@@ -41,80 +41,189 @@ listed below.
 
 # EY Data Science Challenge Quickstart
 
-###  _**Creating a Repository in GitHub**_
+##  Creating a Repository in GitHub
 
-•	Login to GitHub with your username and password. If you don’t have one, please sign up. After logging on, create a new repository in GitHub by clicking on ‘New’ button as highlighted in the picture below.
+1. Login to GitHub with your username and password. If you don’t have one,
+   please sign up. After logging on, create a new repository in GitHub by
+   clicking on ‘New’ button as highlighted in the picture below.
 
-![image](https://user-images.githubusercontent.com/79289948/109950288-7765e200-7d30-11eb-9872-7dd3ddb2879d.png)
+   ![image](https://user-images.githubusercontent.com/79289948/109950288-7765e200-7d30-11eb-9872-7dd3ddb2879d.png)
 
-•	A new page appears. Type in a repository name and description. Remember to make the repository private so that only your teammates have access to your code. Finally click on ‘Create Repository’ button at the bottom of the page.
+2. A new page appears. Type in a repository name and description. Remember to
+   make the repository private so that only your teammates have access to your
+   code. Finally click on ‘Create Repository’ button at the bottom of the page.
 
-![image](https://user-images.githubusercontent.com/79289948/109960193-9bc7bb80-7d3c-11eb-9477-0f036aee261d.png)
+   What you name the repository is up to you, it doesn't have to be unique
+   since it is specific to your user, so something like `bushfire-challenge` is
+   fine.
 
-•	Inviting your teammates to collaborate: Navigate to the main page of the repository you have created. Under your repository name, click Settings. In the left sidebar, click Manage access. Click ‘Invite a collaborator’.
+   ![image](https://user-images.githubusercontent.com/79289948/109960193-9bc7bb80-7d3c-11eb-9477-0f036aee261d.png)
 
-![image](https://user-images.githubusercontent.com/79289948/109960338-c285f200-7d3c-11eb-99db-902f992ccd18.png)
+3. Inviting your teammates to collaborate: Navigate to the main page of the
+   repository you have created. Under your repository name, click Settings. In
+   the left sidebar, click Manage access. Click ‘Invite a collaborator’.
 
-### _**Setup Git on your Virtual Machine**_
+   You'll need your teammates GitHub usernames to give them access.
 
-•	Launch Jupyter notebooks (in your VM) by entering the public domain IP in your browser.  Open a new Terminal windows by clicking on the ‘New’ button on the right and then selecting ‘Terminal’.
-
-![image](https://user-images.githubusercontent.com/79289948/109960655-2ad4d380-7d3d-11eb-88d9-0a6291507f5e.png)
-
-•	Once the terminal is open, setup your name & email in git by running following commands on terminal
-
-![image](https://user-images.githubusercontent.com/79289948/109960746-4809a200-7d3d-11eb-9ada-c8e69de2a9d0.png)
-
-
-•	Connect your git client with GitHub by caching your password. Running the following in the command line will store your credentials:
-
-![image](https://user-images.githubusercontent.com/79289948/109960872-65d70700-7d3d-11eb-870a-e68678a770e4.png)
+   ![image](https://user-images.githubusercontent.com/79289948/109960338-c285f200-7d3c-11eb-99db-902f992ccd18.png)
 
 
+## Setup Git On Your Virtual Machine
 
-### _**Clone Repository**_
+1. Launch Jupyter notebooks (in your VM) by entering the public domain IP in
+   your browser.  Open a new Terminal windows by clicking on the ‘New’ button
+   on the right and then selecting ‘Terminal’.
 
-•	Let’s clone the GitHub repository on our VM by running following on the terminal. The below command will create TeamZ_Repository directory on our Virtual machine which is linked to username/ TeamZ_Repository on GitHub. It will also clone any files that may be inside the folder. This way you can also access your teammate's files.
+   ![image](https://user-images.githubusercontent.com/79289948/109960655-2ad4d380-7d3d-11eb-88d9-0a6291507f5e.png)
 
-![image](https://user-images.githubusercontent.com/79289948/109961056-974fd280-7d3d-11eb-916b-3c8fb33105dd.png)
+2. Once the terminal is open, setup your name & email in git by running
+   following commands on terminal
 
-When prompted, please enter your username and password for your GitHub account.
-
-![image](https://user-images.githubusercontent.com/79289948/109961126-ad5d9300-7d3d-11eb-866c-da86f5bc3d5f.png)
-
-Please note that the https link of the repository to be cloned is taken from GitHub by clicking on the green button ‘code’:
-
-![image](https://user-images.githubusercontent.com/79289948/109961401-0cbba300-7d3e-11eb-8de4-60685c48da00.png)
-
-•	After this step, you would be able to see TeamZ_Repository in your Virtual machine tree. This can be your working repository or folder where you put any codes you would like to manage via Github.
-
-![image](https://user-images.githubusercontent.com/79289948/109961619-4e4c4e00-7d3e-11eb-9480-be28d6fce42b.png)
+   ```sh
+   git config --global user.name "Your Name"
+   git config --global user.email "your@email.com"
+   ```
 
 
-### _**Push Notebooks to GitHub**_
+3. Connect your git client with GitHub by caching your password. Running the
+   following in the command line will store your credentials:
 
-•	Our repository TeamZ_repository is empty initially. Let’s assume you create some code in a new notebook:  `TeamZ_repository/AnalysisCode1.ipynb` in the virtual Machine. You can push this notebook to Github by following commands: 
-
-![image](https://user-images.githubusercontent.com/79289948/109961765-7b006580-7d3e-11eb-887a-be8739b28919.png)
-
-This tells the VM git client to start tracking the file. `git status` command tells which files are being tracked as shown in picture below.
-
-![image](https://user-images.githubusercontent.com/79289948/109961882-a71be680-7d3e-11eb-92db-7398c0e4a048.png)
-
-You can see that AnalysisCode1.ipynb is under `Changes to be committed` so it’s being tracked by our git client (in this case it is on our Virtual Machine). 
-
-•	Next use `git commit` to commit the changes using the below command. Commit simply creates a checkpoint (or version) that you can revert back to at any time. It is best practice to leave a comment describing the what the changes in this version are, and who made them (your name).
-
-![image](https://user-images.githubusercontent.com/79289948/109962173-fc57f800-7d3e-11eb-802a-dc4ffaa2a0dd.png)
-
-•	Now finally push this commit to GitHub using the command below. When prompted, please enter your github username and password.
-
-![image](https://user-images.githubusercontent.com/79289948/109962516-640e4300-7d3f-11eb-8830-aa2985847af8.png)
+   ```sh
+   git config --global credential.helper wincred
+   ```
 
 
-Now your code is stored as a version in your team's Github repository. As you and your teammates work, if you wish to get the latest committed changes made by your teammates, follow the instructions above under "Clone Repository" again to refresh the files in your environment.
+## Clone Your Repository
+
+1. Grab the repository URL from its page in GitHub
+
+   ![image](https://user-images.githubusercontent.com/79289948/109961401-0cbba300-7d3e-11eb-8de4-60685c48da00.png)
+
+2. Clone the repository to your VM with the below command, replacing the URL
+   with the one your copied:
+
+   ```sh
+   git clone https://github.com/USERNAME/REPO.git
+   ```
+
+   When prompted, please enter your username and password for your GitHub
+   account.
+
+   ![image](https://user-images.githubusercontent.com/79289948/109961126-ad5d9300-7d3d-11eb-866c-da86f5bc3d5f.png)
+
+   Please note that the https link of the repository to be cloned is taken from
+   GitHub by clicking on the green button ‘code’:
+
+3. You should see your repository folder in your Virtual machine tree. This is
+   your working directory where you put your code.
+
+   ![image](https://user-images.githubusercontent.com/79289948/109961619-4e4c4e00-7d3e-11eb-9480-be28d6fce42b.png)
 
 
+## Commit Code To Your Repository
+
+1. Our repository is empty initially. Let’s assume you create
+   some code in a new notebook:  `myrepo/AnalysisCode1.ipynb` in the
+   virtual Machine. You can push this notebook to Github by following commands: 
+
+   ```sh
+   cd myrepo
+   git add AnalysisCode1.ipynb
+   ```
+
+   This tells the VM git client to start tracking the file.
+
+   Run `git status` for a summary of which files are tracked, new and modified.
+
+   ![image](https://user-images.githubusercontent.com/79289948/109961882-a71be680-7d3e-11eb-92db-7398c0e4a048.png)
+
+   You can see that AnalysisCode1.ipynb is under `Changes to be committed` so
+   it’s being tracked by our git client (in this case it is on our Virtual
+   Machine). 
+
+2. Next use `git commit` to commit the changes using the below command. Commit
+   simply creates a checkpoint (or version) that you can revert back to at any
+   time.
+
+   Use the `-m` flag to include a comment describing what you did. This is
+   required.
+
+   ```sh
+   git commit -m "Add some analysis code"
+   ```
+
+3. So far you have only committed changes to your local repository. To share
+   with your teammates, you need to push the commits to GitHub.
+
+   First it's a good idea to check if any of your teammates have pushed any
+   changes, make sure you have committed all your changes then run:
+
+   ```sh
+   git pull
+   ```
+
+   If there are change from your teammates, your local repository will be
+   updated with them.
+
+   If you have changed the same files as your teammates, you may encounter a
+   merge conflict. This is when git is unable to determine which change to keep
+   and must be manually resolved. The [GitHub documentation on merge
+   conflicts](https://docs.github.com/en/enterprise-server@2.20/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-using-the-command-line)
+   provides a detailed overview of this scenario.
+
+   Once your local repository is up to date with theremote GitHub version, you
+   can push your changes:
+
+   ```sh
+   git push
+   ```
+
+   Now your code is stored as a version in your team's Github repository. At
+   this point it's a good idea to communicate to your teammates that you have
+   made changes, so that they know to update their own repositories.
 
 
+# Git Best Practices for Jupyter Notebooks
 
+## Using Git Ignore
+
+It's a good idea to instruct git to ignore certain files that are specific
+to your workspace and may cause problems when your teammates try to run the
+code.
+
+Create a `.gitignore` file in the root of your repository:
+
+```sh
+touch .gitignore
+```
+
+You can now edit this file in Jupyter (or from the terminal). Add the below
+content:
+
+```
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+profile_default/
+ipython_config.py
+```
+
+
+## Using NBStripout
+
+When working with notebooks, all the code and any output generated is stored in
+JSON format. Typically, the cell outputs aren't something we want to track with
+git. Jupyter let's us clear the output with menu option `Cell` > `All Output` >
+`Clear`, but it's easy to forget to do this before committing your changes.
+
+To do it automatically we can use a tool called
+[nbstripout](https://github.com/kynan/nbstripout).
+
+Using a VM terminal (e.g. through Jupyter New > Terminal) runthe below from the
+repository root:
+
+```sh
+pip install nbstripout
+nbstripout --install
+```
+
+Now when you commit changes, cell output will automatically be cleared.
