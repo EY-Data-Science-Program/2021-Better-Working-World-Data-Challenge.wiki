@@ -2,7 +2,7 @@
 
 ## Welcome!
 
-This github repository has been created for participants in the Better Working World Data Challenge. The repository contains code and documentation used to set up and manage an analysis environment for completing the Challenge. For more information on the Challenge itself, see the Welcome Booklet <here>.
+This github repository has been created for participants in the Better Working World Data Challenge. The repository contains code and documentation used to set up and manage an analysis environment for completing the Challenge. For more information on the Challenge itself, see the Welcome Booklet<here>.
 
 ## Contents
 
