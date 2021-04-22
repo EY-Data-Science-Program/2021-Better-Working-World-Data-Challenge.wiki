@@ -18,4 +18,5 @@ EY has been working closely with Geoscience Australia and Microsoft to provide a
 
 * Section 5 covers some additional options for advanced users. If you want to use services such as Azure Machine Learning, or do large file transfers to or from your environment check out this section.
 
-You can also check out the [Welcome Booklet](https://rebrand.ly/EY-welcome-booklet). 
+## What technology are you using?
+We'd like to provide the best technical support available to help you complete the Challenge - [tell us about your technology setup](https://forms.office.com/r/CfvHqVtzW8) so we can tailor the resources we offer you.
