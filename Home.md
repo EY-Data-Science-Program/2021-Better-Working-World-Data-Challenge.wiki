@@ -4,6 +4,9 @@
 
 This github repository has been created for participants in the Better Working World Data Challenge. The repository contains code and documentation used to set up and manage an analysis environment for completing the Challenge. For more information on the Challenge, see the [Welcome Booklet](https://rebrand.ly/EY-welcome-booklet) and watch the [Data Challenge YouTube Channel](https://www.youtube.com/playlist?list=PL3ZOd0y-i_r7jaVoESJy77pNlagNCv_sT).
 
+## What technology are you using?
+We'd like to provide the best technical support available to help you complete the Challenge - [tell us about your technology setup](https://forms.office.com/r/CfvHqVtzW8) so we can tailor the resources we offer you.
+
 ## Contents
 
 EY has been working closely with Geoscience Australia and Microsoft to provide a suitable environment for developing your solution to the Challenge. Check out the menu on the right to deploy your very own instance of the environment.
@@ -17,6 +20,3 @@ EY has been working closely with Geoscience Australia and Microsoft to provide a
 * Section 4 covers troubleshooting. We’ll be continuously updating this section throughout the Challenge so check back here if you have any infrastructure or deployment related issues.
 
 * Section 5 covers some additional options for advanced users. If you want to use services such as Azure Machine Learning, or do large file transfers to or from your environment check out this section.
-
-## What technology are you using?
-We'd like to provide the best technical support available to help you complete the Challenge - [tell us about your technology setup](https://forms.office.com/r/CfvHqVtzW8) so we can tailor the resources we offer you.
