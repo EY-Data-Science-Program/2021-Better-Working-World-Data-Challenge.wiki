@@ -4,14 +4,16 @@
 
 This github repository has been created for participants in the Better Working World Data Challenge. The repository contains code and documentation used to set up and manage a data and analytics environment for completing the Challenge. 
 
-To get started on the Challenge, see the [Welcome Booklet](https://rebrand.ly/EY-welcome-booklet) and watch the [Data Challenge YouTube Channel](https://www.youtube.com/playlist?list=PL3ZOd0y-i_r7jaVoESJy77pNlagNCv_sT). In particular, check out [From sign up to submission in 20 minutes flat on Microsoft Azure](https://youtu.be/FxCjDc0GRxI). We also encourage you to join the conversation on the [Discussion Board](https://github.com/EY-Data-Science-Program/2021-Better-Working-World-Data-Challenge/discussions)! If you are a student, be sure to [redeem your complementary Azure credits](https://github.com/EY-Data-Science-Program/2021-Better-Working-World-Data-Challenge/wiki/1a.-Creating-an-Azure-for-Students-subscription)!
+To get started on the Challenge, see the [Welcome Booklet](https://rebrand.ly/EY-welcome-booklet) and watch the [Data Challenge YouTube Channel](https://www.youtube.com/playlist?list=PL3ZOd0y-i_r7jaVoESJy77pNlagNCv_sT). In particular, check out [From sign up to submission in 20 minutes flat on Microsoft Azure](https://youtu.be/FxCjDc0GRxI). If you are a student, be sure to [redeem your complementary Azure credits](https://github.com/EY-Data-Science-Program/2021-Better-Working-World-Data-Challenge/wiki/1a.-Creating-an-Azure-for-Students-subscription)! 
 
-## What technology are you using?
-We'd like to provide the best technical support available to help you complete the Challenge - [tell us about your technology setup](https://forms.office.com/r/CfvHqVtzW8) so we can tailor the resources we offer you.
+We encourage you to join the conversation on the [Discussion Board](https://github.com/EY-Data-Science-Program/2021-Better-Working-World-Data-Challenge/discussions) where you can submit questions if you need help.
+
+## What technical support do you need?
+We'd like to provide the best technical support available to help you complete the Challenge - [tell us about your technology setup](https://forms.office.com/r/CfvHqVtzW8) and any help you need so that we can tailor the resources we offer you.
 
 ## Contents
 
-EY has been working closely with Geoscience Australia and Microsoft to provide a suitable environment for developing your solution to the Challenge. Check out the menu on the right to deploy your very own instance of the environment.
+EY has been working closely with Geoscience Australia and Microsoft to provide a suitable environment for developing your solution to the Challenge. Check out the menu on the right to deploy your very own instance of the environment which contains all the data and technology you need.
 
 * Section 1 covers getting set up with your analysis environment. This means creating the place where you will write your code and work on your solution to the Challenge. You have a couple of options depending on your preferred infrastructure. We recommend going with Azure.
 
