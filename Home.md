@@ -4,7 +4,7 @@
 
 This github repository has been created for participants in the Better Working World Data Challenge. The repository contains code and documentation used to set up and manage a data and analytics environment for completing the Challenge. 
 
-To get started on the Challenge, read the [Welcome Booklet](https://rebrand.ly/EY-welcome-booklet) and then watch [From sign up to submission in 20 minutes flat on Microsoft Azure](https://youtu.be/FxCjDc0GRxI). If you are a student, be sure to [redeem your complementary Azure credits](https://github.com/EY-Data-Science-Program/2021-Better-Working-World-Data-Challenge/wiki/1a.-Creating-an-Azure-for-Students-subscription)! 
+To get started on the Challenge, read the [Welcome Booklet](https://rebrand.ly/EY-welcome-booklet) and then watch [From sign up to submission in 20 minutes flat on Microsoft Azure](https://youtu.be/FxCjDc0GRxI). If you are a student, be sure to [redeem your complementary Azure credits](https://github.com/EY-Data-Science-Program/2021-Better-Working-World-Data-Challenge/wiki/1a.-Creating-an-Azure-for-Students-subscription)! The credits are available even if you've previously had a Azure for Students account.
 
 We encourage you to join the conversation on the [Discussion Board](https://github.com/EY-Data-Science-Program/2021-Better-Working-World-Data-Challenge/discussions) where you can submit questions if you need help.
 
